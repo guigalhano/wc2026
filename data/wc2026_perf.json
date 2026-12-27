@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:56:32.801083+00:00",
+  "updated_at": "2026-12-27T18:46:06.326773+00:00",
   "teams": [
     {
       "code": "ESP",
@@ -7,14 +7,14 @@
       "games": 8,
       "goals_for": 14,
       "goals_against": 1,
-      "xg_for": 16.91210170302802,
-      "xg_against": 5.336240101093122,
+      "xg_for": 18.95,
+      "xg_against": 4.890000000000001,
       "wins": 7,
       "draws": 1,
       "losses": 0,
       "points": 22,
       "expected_points": 16.988821752320895,
-      "big_chances_created": 12,
+      "big_chances_created": 24,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -32,8 +32,8 @@
           "date": "2026-06-21",
           "gf": 4,
           "ga": 0,
-          "xgf": 3.26,
-          "xga": 0.37,
+          "xgf": 3.15,
+          "xga": 0.59,
           "result": "W",
           "p_win": 0.901
         },
@@ -62,8 +62,8 @@
           "date": "2026-07-06",
           "gf": 1,
           "ga": 0,
-          "xgf": 1.36,
-          "xga": 0.89,
+          "xgf": 1.93,
+          "xga": 1.04,
           "result": "W",
           "p_win": 0.441
         },
@@ -92,16 +92,29 @@
           "date": "2026-07-19",
           "gf": 1,
           "ga": 0,
-          "xgf": 1.22,
-          "xga": 0.99,
+          "xgf": 2.81,
+          "xga": 0.17,
           "result": "W",
           "p_win": 0.375
         }
       ],
       "xpts": 16.99,
       "delta_pts": 5.01,
-      "xgf": 2.11,
-      "xga": 0.67
+      "xgf": 2.37,
+      "xga": 0.61,
+      "efi": {
+        "games": 8,
+        "xg_official": 2.18,
+        "pass_accuracy": 90.4,
+        "avg_distance_km": 7.52,
+        "sprints": 455.6,
+        "forced_turnovers": 49.9,
+        "linebreaks_completed": 168.9,
+        "linebreaks_attempted": 219.5,
+        "top_speed": 34.0,
+        "shot_accuracy": 38.6
+      },
+      "dgf_efi": -0.43
     },
     {
       "code": "NOR",
@@ -109,14 +122,14 @@
       "games": 6,
       "goals_for": 13,
       "goals_against": 11,
-      "xg_for": 11.88075448952629,
-      "xg_against": 9.7511967583282,
+      "xg_for": 12.68,
+      "xg_against": 12.24,
       "wins": 4,
       "draws": 0,
       "losses": 2,
       "points": 12,
       "expected_points": 8.642055930492193,
-      "big_chances_created": 12,
+      "big_chances_created": 22,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -124,8 +137,8 @@
           "date": "2026-06-16",
           "gf": 4,
           "ga": 1,
-          "xgf": 2.7,
-          "xga": 0.45,
+          "xgf": 2.6,
+          "xga": 1.55,
           "result": "W",
           "p_win": 0.831
         },
@@ -154,8 +167,8 @@
           "date": "2026-06-30",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.7,
-          "xga": 0.71,
+          "xgf": 2.02,
+          "xga": 2.09,
           "result": "W",
           "p_win": 0.578
         },
@@ -174,16 +187,29 @@
           "date": "2026-07-11",
           "gf": 1,
           "ga": 2,
-          "xgf": 0.78,
-          "xga": 1.55,
+          "xgf": 1.36,
+          "xga": 1.56,
           "result": "L",
           "p_win": 0.153
         }
       ],
       "xpts": 8.64,
       "delta_pts": 3.36,
-      "xgf": 1.98,
-      "xga": 1.63
+      "xgf": 2.11,
+      "xga": 2.04,
+      "efi": {
+        "games": 6,
+        "xg_official": 1.66,
+        "pass_accuracy": 87.6,
+        "avg_distance_km": 7.81,
+        "sprints": 460.2,
+        "forced_turnovers": 32.2,
+        "linebreaks_completed": 109.3,
+        "linebreaks_attempted": 163.8,
+        "top_speed": 36.5,
+        "shot_accuracy": 46.2
+      },
+      "dgf_efi": 0.51
     },
     {
       "code": "ARG",
@@ -191,14 +217,14 @@
       "games": 8,
       "goals_for": 19,
       "goals_against": 8,
-      "xg_for": 18.860224915498513,
-      "xg_against": 6.066618489187546,
+      "xg_for": 16.620000000000005,
+      "xg_against": 8.72,
       "wins": 7,
       "draws": 0,
       "losses": 1,
       "points": 21,
       "expected_points": 18.1240897432128,
-      "big_chances_created": 3,
+      "big_chances_created": 22,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -206,8 +232,8 @@
           "date": "2026-06-17",
           "gf": 3,
           "ga": 0,
-          "xgf": 2.63,
-          "xga": 0.46,
+          "xgf": 1.0,
+          "xga": 0.43,
           "result": "W",
           "p_win": 0.818
         },
@@ -216,8 +242,8 @@
           "date": "2026-06-22",
           "gf": 2,
           "ga": 0,
-          "xgf": 2.49,
-          "xga": 0.49,
+          "xgf": 2.47,
+          "xga": 0.79,
           "result": "W",
           "p_win": 0.795
         },
@@ -226,8 +252,8 @@
           "date": "2026-06-28",
           "gf": 3,
           "ga": 1,
-          "xgf": 4.5,
-          "xga": 0.26,
+          "xgf": 2.14,
+          "xga": 0.63,
           "result": "W",
           "p_win": 0.97
         },
@@ -246,8 +272,8 @@
           "date": "2026-07-07",
           "gf": 3,
           "ga": 2,
-          "xgf": 2.68,
-          "xga": 0.45,
+          "xgf": 3.72,
+          "xga": 1.0,
           "result": "W",
           "p_win": 0.828
         },
@@ -256,8 +282,8 @@
           "date": "2026-07-12",
           "gf": 3,
           "ga": 1,
-          "xgf": 1.83,
-          "xga": 0.66,
+          "xgf": 2.48,
+          "xga": 1.03,
           "result": "W",
           "p_win": 0.622
         },
@@ -266,8 +292,8 @@
           "date": "2026-07-15",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.06,
-          "xga": 1.14,
+          "xgf": 1.95,
+          "xga": 0.65,
           "result": "W",
           "p_win": 0.293
         },
@@ -276,16 +302,29 @@
           "date": "2026-07-19",
           "gf": 0,
           "ga": 1,
-          "xgf": 0.99,
-          "xga": 1.22,
+          "xgf": 0.17,
+          "xga": 2.81,
           "result": "L",
           "p_win": 0.257
         }
       ],
       "xpts": 18.12,
       "delta_pts": 2.88,
-      "xgf": 2.36,
-      "xga": 0.76
+      "xgf": 2.08,
+      "xga": 1.09,
+      "efi": {
+        "games": 8,
+        "xg_official": 1.93,
+        "pass_accuracy": 89.5,
+        "avg_distance_km": 7.35,
+        "sprints": 421.2,
+        "forced_turnovers": 43.9,
+        "linebreaks_completed": 129.9,
+        "linebreaks_attempted": 180.6,
+        "top_speed": 35.2,
+        "shot_accuracy": 40.0
+      },
+      "dgf_efi": 0.45
     },
     {
       "code": "ING",
@@ -293,14 +332,14 @@
       "games": 8,
       "goals_for": 20,
       "goals_against": 12,
-      "xg_for": 20.975124693897733,
-      "xg_against": 11.537749727243952,
+      "xg_for": 20.490000000000002,
+      "xg_against": 13.01,
       "wins": 6,
       "draws": 1,
       "losses": 1,
       "points": 19,
       "expected_points": 16.472616996029245,
-      "big_chances_created": 29,
+      "big_chances_created": 32,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -358,8 +397,8 @@
           "date": "2026-07-11",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.55,
-          "xga": 0.78,
+          "xgf": 1.56,
+          "xga": 1.36,
           "result": "W",
           "p_win": 0.521
         },
@@ -368,8 +407,8 @@
           "date": "2026-07-15",
           "gf": 1,
           "ga": 2,
-          "xgf": 1.14,
-          "xga": 1.06,
+          "xgf": 0.65,
+          "xga": 1.95,
           "result": "L",
           "p_win": 0.336
         },
@@ -386,8 +425,21 @@
       ],
       "xpts": 16.47,
       "delta_pts": 2.53,
-      "xgf": 2.62,
-      "xga": 1.44
+      "xgf": 2.56,
+      "xga": 1.63,
+      "efi": {
+        "games": 8,
+        "xg_official": 1.88,
+        "pass_accuracy": 89.1,
+        "avg_distance_km": 7.23,
+        "sprints": 441.9,
+        "forced_turnovers": 34.2,
+        "linebreaks_completed": 119.9,
+        "linebreaks_attempted": 172.0,
+        "top_speed": 36.2,
+        "shot_accuracy": 44.1
+      },
+      "dgf_efi": 0.62
     },
     {
       "code": "PAR",
@@ -395,14 +447,14 @@
       "games": 5,
       "goals_for": 3,
       "goals_against": 6,
-      "xg_for": 2.282879804254252,
-      "xg_against": 11.313192882390766,
+      "xg_for": 8.459999999999999,
+      "xg_against": 16.08,
       "wins": 1,
       "draws": 2,
       "losses": 2,
       "points": 5,
       "expected_points": 2.6937578644374804,
-      "big_chances_created": 0,
+      "big_chances_created": 10,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -410,8 +462,8 @@
           "date": "2026-06-13",
           "gf": 1,
           "ga": 4,
-          "xgf": 0.5,
-          "xga": 2.41,
+          "xgf": 1.0,
+          "xga": 2.69,
           "result": "L",
           "p_win": 0.04
         },
@@ -440,8 +492,8 @@
           "date": "2026-06-29",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.52,
-          "xga": 2.33,
+          "xgf": 6.2,
+          "xga": 6.81,
           "result": "D",
           "p_win": 0.045
         },
@@ -458,8 +510,21 @@
       ],
       "xpts": 2.69,
       "delta_pts": 2.31,
-      "xgf": 0.46,
-      "xga": 2.26
+      "xgf": 1.69,
+      "xga": 3.22,
+      "efi": {
+        "games": 5,
+        "xg_official": 0.4,
+        "pass_accuracy": 70.2,
+        "avg_distance_km": 7.34,
+        "sprints": 428.2,
+        "forced_turnovers": 49.8,
+        "linebreaks_completed": 54.4,
+        "linebreaks_attempted": 132.6,
+        "top_speed": 34.7,
+        "shot_accuracy": 22.9
+      },
+      "dgf_efi": 0.2
     },
     {
       "code": "AFS",
@@ -467,14 +532,14 @@
       "games": 4,
       "goals_for": 2,
       "goals_against": 4,
-      "xg_for": 2.248357966434343,
-      "xg_against": 8.673188799056508,
+      "xg_for": 2.923482012472447,
+      "xg_against": 8.060077912516306,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 2.0607721921055098,
-      "big_chances_created": 0,
+      "big_chances_created": 1,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -482,8 +547,8 @@
           "date": "2026-06-11",
           "gf": 0,
           "ga": 2,
-          "xgf": 0.37,
-          "xga": 3.29,
+          "xgf": 0.18,
+          "xga": 1.87,
           "result": "L",
           "p_win": 0.01
         },
@@ -492,8 +557,8 @@
           "date": "2026-06-18",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.92,
-          "xga": 1.32,
+          "xgf": 1.78,
+          "xga": 2.13,
           "result": "D",
           "p_win": 0.221
         },
@@ -520,8 +585,21 @@
       ],
       "xpts": 2.06,
       "delta_pts": 1.94,
-      "xgf": 0.56,
-      "xga": 2.17
+      "xgf": 0.73,
+      "xga": 2.02,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.62,
+        "pass_accuracy": 84.8,
+        "avg_distance_km": 7.53,
+        "sprints": 471.0,
+        "forced_turnovers": 39.5,
+        "linebreaks_completed": 103.5,
+        "linebreaks_attempted": 174.0,
+        "top_speed": 35.2,
+        "shot_accuracy": 28.2
+      },
+      "dgf_efi": -0.12
     },
     {
       "code": "RDC",
@@ -529,14 +607,14 @@
       "games": 4,
       "goals_for": 5,
       "goals_against": 5,
-      "xg_for": 3.0038461641206338,
-      "xg_against": 9.341002127885476,
+      "xg_for": 3.355622697486643,
+      "xg_against": 7.13537463598017,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 2.155726799222071,
-      "big_chances_created": 1,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -544,8 +622,8 @@
           "date": "2026-06-17",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.43,
-          "xga": 2.83,
+          "xgf": 0.78,
+          "xga": 0.62,
           "result": "D",
           "p_win": 0.021
         },
@@ -582,8 +660,21 @@
       ],
       "xpts": 2.16,
       "delta_pts": 1.84,
-      "xgf": 0.75,
-      "xga": 2.34
+      "xgf": 0.84,
+      "xga": 1.78,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.93,
+        "pass_accuracy": 81.3,
+        "avg_distance_km": 6.99,
+        "sprints": 445.0,
+        "forced_turnovers": 43.0,
+        "linebreaks_completed": 88.8,
+        "linebreaks_attempted": 160.0,
+        "top_speed": 34.4,
+        "shot_accuracy": 24.4
+      },
+      "dgf_efi": 0.32
     },
     {
       "code": "CDM",
@@ -591,14 +682,14 @@
       "games": 4,
       "goals_for": 5,
       "goals_against": 4,
-      "xg_for": 4.9846287497316935,
-      "xg_against": 6.589107234577835,
+      "xg_for": 5.906622743023284,
+      "xg_against": 7.020081680643949,
       "wins": 2,
       "draws": 0,
       "losses": 2,
       "points": 6,
       "expected_points": 4.261495010165821,
-      "big_chances_created": 2,
+      "big_chances_created": 8,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -626,8 +717,8 @@
           "date": "2026-06-25",
           "gf": 2,
           "ga": 0,
-          "xgf": 2.02,
-          "xga": 0.6,
+          "xgf": 1.56,
+          "xga": 0.71,
           "result": "W",
           "p_win": 0.681
         },
@@ -636,16 +727,29 @@
           "date": "2026-06-30",
           "gf": 1,
           "ga": 2,
-          "xgf": 0.71,
-          "xga": 1.7,
+          "xgf": 2.09,
+          "xga": 2.02,
           "result": "L",
           "p_win": 0.121
         }
       ],
       "xpts": 4.26,
       "delta_pts": 1.74,
-      "xgf": 1.25,
-      "xga": 1.65
+      "xgf": 1.48,
+      "xga": 1.76,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.38,
+        "pass_accuracy": 87.7,
+        "avg_distance_km": 6.8,
+        "sprints": 423.0,
+        "forced_turnovers": 44.0,
+        "linebreaks_completed": 121.8,
+        "linebreaks_attempted": 172.0,
+        "top_speed": 34.7,
+        "shot_accuracy": 31.1
+      },
+      "dgf_efi": -0.13
     },
     {
       "code": "BOS",
@@ -653,14 +757,14 @@
       "games": 4,
       "goals_for": 5,
       "goals_against": 8,
-      "xg_for": 2.9495436622225655,
-      "xg_against": 6.618444288911517,
+      "xg_for": 3.4499999999999997,
+      "xg_against": 6.859999999999999,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 2.3439498719141936,
-      "big_chances_created": 0,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -668,8 +772,8 @@
           "date": "2026-06-12",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.55,
-          "xga": 2.21,
+          "xgf": 1.13,
+          "xga": 1.63,
           "result": "D",
           "p_win": 0.054
         },
@@ -678,8 +782,8 @@
           "date": "2026-06-18",
           "gf": 1,
           "ga": 4,
-          "xgf": 0.58,
-          "xga": 2.08,
+          "xgf": 0.46,
+          "xga": 2.28,
           "result": "L",
           "p_win": 0.067
         },
@@ -688,8 +792,8 @@
           "date": "2026-06-24",
           "gf": 3,
           "ga": 1,
-          "xgf": 1.14,
-          "xga": 1.06,
+          "xgf": 1.18,
+          "xga": 1.68,
           "result": "W",
           "p_win": 0.334
         },
@@ -706,8 +810,21 @@
       ],
       "xpts": 2.34,
       "delta_pts": 1.66,
-      "xgf": 0.74,
-      "xga": 1.65
+      "xgf": 0.86,
+      "xga": 1.71,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.51,
+        "pass_accuracy": 81.4,
+        "avg_distance_km": 7.09,
+        "sprints": 439.0,
+        "forced_turnovers": 42.0,
+        "linebreaks_completed": 79.0,
+        "linebreaks_attempted": 145.5,
+        "top_speed": 34.8,
+        "shot_accuracy": 37.8
+      },
+      "dgf_efi": 0.74
     },
     {
       "code": "SUI",
@@ -715,14 +832,14 @@
       "games": 6,
       "goals_for": 10,
       "goals_against": 6,
-      "xg_for": 8.552833090495348,
-      "xg_against": 6.642872389807314,
+      "xg_for": 15.42,
+      "xg_against": 13.030000000000001,
       "wins": 3,
       "draws": 2,
       "losses": 1,
       "points": 11,
       "expected_points": 9.562367027784884,
-      "big_chances_created": 2,
+      "big_chances_created": 20,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -730,8 +847,8 @@
           "date": "2026-06-13",
           "gf": 1,
           "ga": 1,
-          "xgf": 2.22,
-          "xga": 0.54,
+          "xgf": 4.63,
+          "xga": 0.82,
           "result": "D",
           "p_win": 0.736
         },
@@ -740,8 +857,8 @@
           "date": "2026-06-18",
           "gf": 4,
           "ga": 1,
-          "xgf": 2.08,
-          "xga": 0.58,
+          "xgf": 2.28,
+          "xga": 0.46,
           "result": "W",
           "p_win": 0.699
         },
@@ -750,8 +867,8 @@
           "date": "2026-06-24",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.07,
-          "xga": 1.13,
+          "xgf": 1.41,
+          "xga": 2.31,
           "result": "W",
           "p_win": 0.298
         },
@@ -770,8 +887,8 @@
           "date": "2026-07-07",
           "gf": 0,
           "ga": 0,
-          "xgf": 0.91,
-          "xga": 1.33,
+          "xgf": 4.46,
+          "xga": 5.73,
           "result": "D",
           "p_win": 0.218
         },
@@ -780,16 +897,29 @@
           "date": "2026-07-12",
           "gf": 1,
           "ga": 3,
-          "xgf": 0.66,
-          "xga": 1.83,
+          "xgf": 1.03,
+          "xga": 2.48,
           "result": "L",
           "p_win": 0.099
         }
       ],
       "xpts": 9.56,
       "delta_pts": 1.44,
-      "xgf": 1.43,
-      "xga": 1.11
+      "xgf": 2.57,
+      "xga": 2.17,
+      "efi": {
+        "games": 6,
+        "xg_official": 1.6,
+        "pass_accuracy": 86.7,
+        "avg_distance_km": 7.43,
+        "sprints": 456.7,
+        "forced_turnovers": 47.5,
+        "linebreaks_completed": 127.5,
+        "linebreaks_attempted": 192.8,
+        "top_speed": 34.7,
+        "shot_accuracy": 40.5
+      },
+      "dgf_efi": 0.07
     },
     {
       "code": "GAN",
@@ -797,14 +927,14 @@
       "games": 4,
       "goals_for": 2,
       "goals_against": 3,
-      "xg_for": 2.9258611719235668,
-      "xg_against": 7.143029042889457,
+      "xg_for": 2.976204335649924,
+      "xg_against": 6.4956119545104265,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 2.5746062972409254,
-      "big_chances_created": 1,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -832,8 +962,8 @@
           "date": "2026-06-27",
           "gf": 1,
           "ga": 2,
-          "xgf": 0.64,
-          "xga": 1.9,
+          "xgf": 0.73,
+          "xga": 0.5,
           "result": "L",
           "p_win": 0.087
         },
@@ -842,16 +972,29 @@
           "date": "2026-07-04",
           "gf": 0,
           "ga": 1,
-          "xgf": 0.54,
-          "xga": 2.22,
+          "xgf": 0.5,
+          "xga": 2.98,
           "result": "L",
           "p_win": 0.053
         }
       ],
       "xpts": 2.57,
       "delta_pts": 1.43,
-      "xgf": 0.73,
-      "xga": 1.79
+      "xgf": 0.74,
+      "xga": 1.62,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.58,
+        "pass_accuracy": 83.9,
+        "avg_distance_km": 6.93,
+        "sprints": 418.0,
+        "forced_turnovers": 39.0,
+        "linebreaks_completed": 72.2,
+        "linebreaks_attempted": 128.0,
+        "top_speed": 35.1,
+        "shot_accuracy": 13.0
+      },
+      "dgf_efi": -0.08
     },
     {
       "code": "MAR",
@@ -859,14 +1002,14 @@
       "games": 6,
       "goals_for": 10,
       "goals_against": 6,
-      "xg_for": 8.76482382653934,
-      "xg_against": 9.017366716469773,
+      "xg_for": 14.29,
+      "xg_against": 12.53,
       "wins": 3,
       "draws": 2,
       "losses": 1,
       "points": 11,
       "expected_points": 9.585305586674615,
-      "big_chances_created": 7,
+      "big_chances_created": 20,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -874,8 +1017,8 @@
           "date": "2026-06-13",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.85,
-          "xga": 1.43,
+          "xgf": 1.7,
+          "xga": 1.26,
           "result": "D",
           "p_win": 0.187
         },
@@ -904,8 +1047,8 @@
           "date": "2026-06-30",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.01,
-          "xga": 1.19,
+          "xgf": 6.03,
+          "xga": 4.7,
           "result": "D",
           "p_win": 0.27
         },
@@ -914,8 +1057,8 @@
           "date": "2026-07-04",
           "gf": 3,
           "ga": 0,
-          "xgf": 1.36,
-          "xga": 0.89,
+          "xgf": 1.02,
+          "xga": 1.06,
           "result": "W",
           "p_win": 0.44
         },
@@ -932,8 +1075,21 @@
       ],
       "xpts": 9.59,
       "delta_pts": 1.41,
-      "xgf": 1.46,
-      "xga": 1.5
+      "xgf": 2.38,
+      "xga": 2.09,
+      "efi": {
+        "games": 6,
+        "xg_official": 1.09,
+        "pass_accuracy": 88.4,
+        "avg_distance_km": 7.35,
+        "sprints": 476.8,
+        "forced_turnovers": 43.7,
+        "linebreaks_completed": 104.5,
+        "linebreaks_attempted": 163.0,
+        "top_speed": 35.5,
+        "shot_accuracy": 37.7
+      },
+      "dgf_efi": 0.58
     },
     {
       "code": "CAB",
@@ -995,7 +1151,20 @@
       "xpts": 1.59,
       "delta_pts": 1.41,
       "xgf": 1.13,
-      "xga": 2.06
+      "xga": 2.06,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.64,
+        "pass_accuracy": 81.8,
+        "avg_distance_km": 7.33,
+        "sprints": 420.2,
+        "forced_turnovers": 47.8,
+        "linebreaks_completed": 96.8,
+        "linebreaks_attempted": 160.2,
+        "top_speed": 35.0,
+        "shot_accuracy": 24.5
+      },
+      "dgf_efi": 0.36
     },
     {
       "code": "EGI",
@@ -1003,14 +1172,14 @@
       "games": 5,
       "goals_for": 8,
       "goals_against": 7,
-      "xg_for": 7.202919017170878,
-      "xg_against": 10.672709623451818,
+      "xg_for": 12.24,
+      "xg_against": 14.750000000000002,
       "wins": 1,
       "draws": 3,
       "losses": 1,
       "points": 6,
       "expected_points": 4.7078039463109755,
-      "big_chances_created": 5,
+      "big_chances_created": 14,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1048,8 +1217,8 @@
           "date": "2026-07-03",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.9,
-          "xga": 1.34,
+          "xgf": 5.39,
+          "xga": 4.38,
           "result": "D",
           "p_win": 0.213
         },
@@ -1058,16 +1227,29 @@
           "date": "2026-07-07",
           "gf": 2,
           "ga": 3,
-          "xgf": 0.45,
-          "xga": 2.68,
+          "xgf": 1.0,
+          "xga": 3.72,
           "result": "L",
           "p_win": 0.026
         }
       ],
       "xpts": 4.71,
       "delta_pts": 1.29,
-      "xgf": 1.44,
-      "xga": 2.13
+      "xgf": 2.45,
+      "xga": 2.95,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.0,
+        "pass_accuracy": 86.5,
+        "avg_distance_km": 7.52,
+        "sprints": 389.4,
+        "forced_turnovers": 40.0,
+        "linebreaks_completed": 92.8,
+        "linebreaks_attempted": 147.0,
+        "top_speed": 35.2,
+        "shot_accuracy": 28.4
+      },
+      "dgf_efi": 0.6
     },
     {
       "code": "MEX",
@@ -1075,14 +1257,14 @@
       "games": 5,
       "goals_for": 10,
       "goals_against": 3,
-      "xg_for": 12.540659682807771,
-      "xg_against": 4.095053489868947,
+      "xg_for": 10.778758897996255,
+      "xg_against": 4.427258369810356,
       "wins": 4,
       "draws": 0,
       "losses": 1,
       "points": 12,
       "expected_points": 10.773468644557159,
-      "big_chances_created": 4,
+      "big_chances_created": 11,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1090,8 +1272,8 @@
           "date": "2026-06-11",
           "gf": 2,
           "ga": 0,
-          "xgf": 3.29,
-          "xga": 0.37,
+          "xgf": 1.87,
+          "xga": 0.18,
           "result": "W",
           "p_win": 0.904
         },
@@ -1110,8 +1292,8 @@
           "date": "2026-06-25",
           "gf": 3,
           "ga": 0,
-          "xgf": 2.88,
-          "xga": 0.42,
+          "xgf": 2.54,
+          "xga": 0.94,
           "result": "W",
           "p_win": 0.857
         },
@@ -1138,8 +1320,21 @@
       ],
       "xpts": 10.77,
       "delta_pts": 1.23,
-      "xgf": 2.51,
-      "xga": 0.82
+      "xgf": 2.16,
+      "xga": 0.89,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.62,
+        "pass_accuracy": 87.3,
+        "avg_distance_km": 6.98,
+        "sprints": 437.2,
+        "forced_turnovers": 35.6,
+        "linebreaks_completed": 100.2,
+        "linebreaks_attempted": 157.4,
+        "top_speed": 34.8,
+        "shot_accuracy": 30.0
+      },
+      "dgf_efi": 0.38
     },
     {
       "code": "COL",
@@ -1147,14 +1342,14 @@
       "games": 5,
       "goals_for": 5,
       "goals_against": 1,
-      "xg_for": 8.962015668408192,
-      "xg_against": 4.19943727741966,
+      "xg_for": 14.12060551372148,
+      "xg_against": 7.704352327859372,
       "wins": 3,
       "draws": 2,
       "losses": 0,
       "points": 11,
       "expected_points": 10.041210079391604,
-      "big_chances_created": 6,
+      "big_chances_created": 18,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1192,8 +1387,8 @@
           "date": "2026-07-04",
           "gf": 1,
           "ga": 0,
-          "xgf": 2.22,
-          "xga": 0.54,
+          "xgf": 2.98,
+          "xga": 0.5,
           "result": "W",
           "p_win": 0.736
         },
@@ -1202,16 +1397,29 @@
           "date": "2026-07-07",
           "gf": 0,
           "ga": 0,
-          "xgf": 1.33,
-          "xga": 0.91,
+          "xgf": 5.73,
+          "xga": 4.46,
           "result": "D",
           "p_win": 0.425
         }
       ],
       "xpts": 10.04,
       "delta_pts": 0.96,
-      "xgf": 1.79,
-      "xga": 0.84
+      "xgf": 2.82,
+      "xga": 1.54,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.46,
+        "pass_accuracy": 87.4,
+        "avg_distance_km": 7.27,
+        "sprints": 417.6,
+        "forced_turnovers": 38.8,
+        "linebreaks_completed": 117.4,
+        "linebreaks_attempted": 179.0,
+        "top_speed": 35.1,
+        "shot_accuracy": 33.0
+      },
+      "dgf_efi": -0.46
     },
     {
       "code": "BEL",
@@ -1219,14 +1427,14 @@
       "games": 6,
       "goals_for": 14,
       "goals_against": 7,
-      "xg_for": 12.717549697400115,
-      "xg_against": 7.337738512273091,
+      "xg_for": 14.160000000000002,
+      "xg_against": 9.6,
       "wins": 3,
       "draws": 2,
       "losses": 1,
       "points": 11,
       "expected_points": 10.234144974546265,
-      "big_chances_created": 12,
+      "big_chances_created": 15,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1264,8 +1472,8 @@
           "date": "2026-07-01",
           "gf": 3,
           "ga": 2,
-          "xgf": 1.24,
-          "xga": 0.98,
+          "xgf": 2.68,
+          "xga": 3.24,
           "result": "W",
           "p_win": 0.382
         },
@@ -1292,8 +1500,21 @@
       ],
       "xpts": 10.23,
       "delta_pts": 0.77,
-      "xgf": 2.12,
-      "xga": 1.22
+      "xgf": 2.36,
+      "xga": 1.6,
+      "efi": {
+        "games": 6,
+        "xg_official": 1.59,
+        "pass_accuracy": 85.8,
+        "avg_distance_km": 7.64,
+        "sprints": 419.5,
+        "forced_turnovers": 41.5,
+        "linebreaks_completed": 100.3,
+        "linebreaks_attempted": 160.7,
+        "top_speed": 34.8,
+        "shot_accuracy": 30.4
+      },
+      "dgf_efi": 0.74
     },
     {
       "code": "FRA",
@@ -1301,14 +1522,14 @@
       "games": 8,
       "goals_for": 20,
       "goals_against": 10,
-      "xg_for": 19.31840431231992,
-      "xg_against": 10.946878881510383,
+      "xg_for": 20.76,
+      "xg_against": 11.55,
       "wins": 6,
       "draws": 0,
       "losses": 2,
       "points": 18,
       "expected_points": 17.415002832244344,
-      "big_chances_created": 24,
+      "big_chances_created": 31,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1346,8 +1567,8 @@
           "date": "2026-06-30",
           "gf": 3,
           "ga": 0,
-          "xgf": 2.65,
-          "xga": 0.46,
+          "xgf": 4.09,
+          "xga": 1.06,
           "result": "W",
           "p_win": 0.822
         },
@@ -1394,8 +1615,21 @@
       ],
       "xpts": 17.42,
       "delta_pts": 0.58,
-      "xgf": 2.41,
-      "xga": 1.37
+      "xgf": 2.6,
+      "xga": 1.44,
+      "efi": {
+        "games": 8,
+        "xg_official": 2.1,
+        "pass_accuracy": 89.5,
+        "avg_distance_km": 7.18,
+        "sprints": 414.0,
+        "forced_turnovers": 41.2,
+        "linebreaks_completed": 126.8,
+        "linebreaks_attempted": 165.6,
+        "top_speed": 37.6,
+        "shot_accuracy": 42.4
+      },
+      "dgf_efi": 0.4
     },
     {
       "code": "SUE",
@@ -1403,14 +1637,14 @@
       "games": 4,
       "goals_for": 7,
       "goals_against": 10,
-      "xg_for": 4.357923054969543,
-      "xg_against": 6.093638326249864,
+      "xg_for": 5.633795499329697,
+      "xg_against": 7.593996745611008,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 3.537744504308245,
-      "big_chances_created": 4,
+      "big_chances_created": 6,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1428,8 +1662,8 @@
           "date": "2026-06-20",
           "gf": 1,
           "ga": 5,
-          "xgf": 0.74,
-          "xga": 1.64,
+          "xgf": 1.41,
+          "xga": 1.7,
           "result": "L",
           "p_win": 0.132
         },
@@ -1448,16 +1682,29 @@
           "date": "2026-06-30",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.46,
-          "xga": 2.65,
+          "xgf": 1.06,
+          "xga": 4.09,
           "result": "L",
           "p_win": 0.027
         }
       ],
       "xpts": 3.54,
       "delta_pts": 0.46,
-      "xgf": 1.09,
-      "xga": 1.52
+      "xgf": 1.41,
+      "xga": 1.9,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.17,
+        "pass_accuracy": 82.4,
+        "avg_distance_km": 6.87,
+        "sprints": 396.5,
+        "forced_turnovers": 37.5,
+        "linebreaks_completed": 91.2,
+        "linebreaks_attempted": 161.0,
+        "top_speed": 37.2,
+        "shot_accuracy": 47.9
+      },
+      "dgf_efi": 0.58
     },
     {
       "code": "ESC",
@@ -1465,14 +1712,14 @@
       "games": 3,
       "goals_for": 1,
       "goals_against": 4,
-      "xg_for": 2.684180240882376,
-      "xg_against": 5.676861045405802,
+      "xg_for": 3.7,
+      "xg_against": 6.380000000000001,
       "wins": 1,
       "draws": 0,
       "losses": 2,
       "points": 3,
       "expected_points": 2.595069215779095,
-      "big_chances_created": 3,
+      "big_chances_created": 4,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1500,16 +1747,29 @@
           "date": "2026-06-24",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.43,
-          "xga": 2.79,
+          "xgf": 1.45,
+          "xga": 3.49,
           "result": "L",
           "p_win": 0.022
         }
       ],
       "xpts": 2.6,
       "delta_pts": 0.4,
-      "xgf": 0.89,
-      "xga": 1.89
+      "xgf": 1.23,
+      "xga": 2.13,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.78,
+        "pass_accuracy": 86.6,
+        "avg_distance_km": 7.26,
+        "sprints": 417.0,
+        "forced_turnovers": 35.7,
+        "linebreaks_completed": 106.3,
+        "linebreaks_attempted": 163.0,
+        "top_speed": 34.3,
+        "shot_accuracy": 24.1
+      },
+      "dgf_efi": -0.45
     },
     {
       "code": "HOL",
@@ -1517,14 +1777,14 @@
       "games": 4,
       "goals_for": 11,
       "goals_against": 5,
-      "xg_for": 6.0708124529506655,
-      "xg_against": 2.975409715727878,
+      "xg_for": 9.635559058248258,
+      "xg_against": 8.664774393576378,
       "wins": 2,
       "draws": 2,
       "losses": 0,
       "points": 8,
       "expected_points": 7.651287321807392,
-      "big_chances_created": 0,
+      "big_chances_created": 9,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1542,8 +1802,8 @@
           "date": "2026-06-20",
           "gf": 5,
           "ga": 1,
-          "xgf": 1.64,
-          "xga": 0.74,
+          "xgf": 1.7,
+          "xga": 1.41,
           "result": "W",
           "p_win": 0.557
         },
@@ -1562,16 +1822,29 @@
           "date": "2026-06-30",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.19,
-          "xga": 1.01,
+          "xgf": 4.7,
+          "xga": 6.03,
           "result": "D",
           "p_win": 0.361
         }
       ],
       "xpts": 7.65,
       "delta_pts": 0.35,
-      "xgf": 1.52,
-      "xga": 0.74
+      "xgf": 2.41,
+      "xga": 2.17,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.25,
+        "pass_accuracy": 88.5,
+        "avg_distance_km": 7.02,
+        "sprints": 397.0,
+        "forced_turnovers": 41.2,
+        "linebreaks_completed": 105.5,
+        "linebreaks_attempted": 152.2,
+        "top_speed": 36.8,
+        "shot_accuracy": 47.8
+      },
+      "dgf_efi": 1.5
     },
     {
       "code": "CUR",
@@ -1579,8 +1852,8 @@
       "games": 3,
       "goals_for": 1,
       "goals_against": 9,
-      "xg_for": 1.6286755929063452,
-      "xg_against": 9.970334056220286,
+      "xg_for": 1.97,
+      "xg_against": 10.389999999999999,
       "wins": 0,
       "draws": 1,
       "losses": 2,
@@ -1594,8 +1867,8 @@
           "date": "2026-06-14",
           "gf": 1,
           "ga": 7,
-          "xgf": 0.33,
-          "xga": 3.68,
+          "xgf": 0.56,
+          "xga": 4.56,
           "result": "L",
           "p_win": 0.005
         },
@@ -1614,16 +1887,29 @@
           "date": "2026-06-25",
           "gf": 0,
           "ga": 2,
-          "xgf": 0.6,
-          "xga": 2.02,
+          "xgf": 0.71,
+          "xga": 1.56,
           "result": "L",
           "p_win": 0.073
         }
       ],
       "xpts": 0.78,
       "delta_pts": 0.22,
-      "xgf": 0.54,
-      "xga": 3.32
+      "xgf": 0.66,
+      "xga": 3.46,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.57,
+        "pass_accuracy": 79.5,
+        "avg_distance_km": 6.86,
+        "sprints": 410.0,
+        "forced_turnovers": 40.3,
+        "linebreaks_completed": 80.0,
+        "linebreaks_attempted": 141.0,
+        "top_speed": 34.7,
+        "shot_accuracy": 24.1
+      },
+      "dgf_efi": -0.24
     },
     {
       "code": "TUR",
@@ -1631,14 +1917,14 @@
       "games": 3,
       "goals_for": 3,
       "goals_against": 5,
-      "xg_for": 6.774824317035852,
-      "xg_against": 4.5541143280026155,
+      "xg_for": 8.58,
+      "xg_against": 4.27,
       "wins": 1,
       "draws": 0,
       "losses": 2,
       "points": 3,
       "expected_points": 2.976435157551693,
-      "big_chances_created": 9,
+      "big_chances_created": 11,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1646,8 +1932,8 @@
           "date": "2026-06-14",
           "gf": 0,
           "ga": 2,
-          "xgf": 0.96,
-          "xga": 1.25,
+          "xgf": 2.77,
+          "xga": 0.97,
           "result": "L",
           "p_win": 0.245
         },
@@ -1674,8 +1960,21 @@
       ],
       "xpts": 2.98,
       "delta_pts": 0.02,
-      "xgf": 2.26,
-      "xga": 1.52
+      "xgf": 2.86,
+      "xga": 1.42,
+      "efi": {
+        "games": 3,
+        "xg_official": 1.83,
+        "pass_accuracy": 87.3,
+        "avg_distance_km": 7.31,
+        "sprints": 429.7,
+        "forced_turnovers": 40.3,
+        "linebreaks_completed": 141.7,
+        "linebreaks_attempted": 208.7,
+        "top_speed": 34.8,
+        "shot_accuracy": 20.0
+      },
+      "dgf_efi": -0.83
     },
     {
       "code": "AUT",
@@ -1683,14 +1982,14 @@
       "games": 4,
       "goals_for": 6,
       "goals_against": 9,
-      "xg_for": 4.789873680093027,
-      "xg_against": 8.201807908960573,
+      "xg_for": 5.6,
+      "xg_against": 8.63,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 4.079537337107499,
-      "big_chances_created": 4,
+      "big_chances_created": 9,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1698,8 +1997,8 @@
           "date": "2026-06-17",
           "gf": 3,
           "ga": 1,
-          "xgf": 1.89,
-          "xga": 0.64,
+          "xgf": 2.4,
+          "xga": 1.09,
           "result": "W",
           "p_win": 0.645
         },
@@ -1708,8 +2007,8 @@
           "date": "2026-06-22",
           "gf": 0,
           "ga": 2,
-          "xgf": 0.49,
-          "xga": 2.49,
+          "xgf": 0.79,
+          "xga": 2.47,
           "result": "L",
           "p_win": 0.035
         },
@@ -1736,8 +2035,21 @@
       ],
       "xpts": 4.08,
       "delta_pts": -0.08,
-      "xgf": 1.2,
-      "xga": 2.05
+      "xgf": 1.4,
+      "xga": 2.16,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.97,
+        "pass_accuracy": 85.4,
+        "avg_distance_km": 7.06,
+        "sprints": 444.0,
+        "forced_turnovers": 37.5,
+        "linebreaks_completed": 103.5,
+        "linebreaks_attempted": 158.8,
+        "top_speed": 34.1,
+        "shot_accuracy": 25.8
+      },
+      "dgf_efi": 0.53
     },
     {
       "code": "ARS",
@@ -1745,14 +2057,14 @@
       "games": 3,
       "goals_for": 1,
       "goals_against": 5,
-      "xg_for": 1.8612805633196525,
-      "xg_against": 6.6128397690787075,
+      "xg_for": 2.3,
+      "xg_against": 7.109999999999999,
       "wins": 0,
       "draws": 2,
       "losses": 1,
       "points": 2,
       "expected_points": 2.1894382943708797,
-      "big_chances_created": 1,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1760,8 +2072,8 @@
           "date": "2026-06-15",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.63,
-          "xga": 1.92,
+          "xgf": 0.85,
+          "xga": 2.53,
           "result": "D",
           "p_win": 0.085
         },
@@ -1770,8 +2082,8 @@
           "date": "2026-06-21",
           "gf": 0,
           "ga": 4,
-          "xgf": 0.37,
-          "xga": 3.26,
+          "xgf": 0.59,
+          "xga": 3.15,
           "result": "L",
           "p_win": 0.01
         },
@@ -1788,8 +2100,21 @@
       ],
       "xpts": 2.19,
       "delta_pts": -0.19,
-      "xgf": 0.62,
-      "xga": 2.2
+      "xgf": 0.77,
+      "xga": 2.37,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.51,
+        "pass_accuracy": 78.5,
+        "avg_distance_km": 7.05,
+        "sprints": 483.3,
+        "forced_turnovers": 42.7,
+        "linebreaks_completed": 82.0,
+        "linebreaks_attempted": 150.3,
+        "top_speed": 33.8,
+        "shot_accuracy": 47.1
+      },
+      "dgf_efi": -0.18
     },
     {
       "code": "CRO",
@@ -1797,8 +2122,8 @@
       "games": 4,
       "goals_for": 6,
       "goals_against": 7,
-      "xg_for": 6.373242929581273,
-      "xg_against": 7.108227288131672,
+      "xg_for": 4.96862661533173,
+      "xg_against": 7.202928729074246,
       "wins": 2,
       "draws": 0,
       "losses": 2,
@@ -1832,8 +2157,8 @@
           "date": "2026-06-27",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.9,
-          "xga": 0.64,
+          "xgf": 0.5,
+          "xga": 0.73,
           "result": "W",
           "p_win": 0.648
         },
@@ -1850,8 +2175,21 @@
       ],
       "xpts": 6.2,
       "delta_pts": -0.2,
-      "xgf": 1.59,
-      "xga": 1.78
+      "xgf": 1.24,
+      "xga": 1.8,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.85,
+        "pass_accuracy": 87.4,
+        "avg_distance_km": 7.3,
+        "sprints": 456.8,
+        "forced_turnovers": 37.2,
+        "linebreaks_completed": 92.8,
+        "linebreaks_attempted": 152.8,
+        "top_speed": 34.1,
+        "shot_accuracy": 45.9
+      },
+      "dgf_efi": 0.65
     },
     {
       "code": "AGL",
@@ -1859,14 +2197,14 @@
       "games": 4,
       "goals_for": 5,
       "goals_against": 9,
-      "xg_for": 5.304973925530602,
-      "xg_against": 6.618602237859895,
+      "xg_for": 5.880000000000001,
+      "xg_against": 5.3,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 4.333759113358929,
-      "big_chances_created": 5,
+      "big_chances_created": 8,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1874,8 +2212,8 @@
           "date": "2026-06-17",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.46,
-          "xga": 2.63,
+          "xgf": 0.43,
+          "xga": 1.0,
           "result": "L",
           "p_win": 0.028
         },
@@ -1884,8 +2222,8 @@
           "date": "2026-06-23",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.82,
-          "xga": 0.66,
+          "xgf": 2.43,
+          "xga": 0.97,
           "result": "W",
           "p_win": 0.622
         },
@@ -1912,8 +2250,21 @@
       ],
       "xpts": 4.33,
       "delta_pts": -0.33,
-      "xgf": 1.33,
-      "xga": 1.65
+      "xgf": 1.47,
+      "xga": 1.32,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.18,
+        "pass_accuracy": 90.2,
+        "avg_distance_km": 7.05,
+        "sprints": 425.8,
+        "forced_turnovers": 45.2,
+        "linebreaks_completed": 120.8,
+        "linebreaks_attempted": 174.0,
+        "top_speed": 33.5,
+        "shot_accuracy": 36.4
+      },
+      "dgf_efi": 0.07
     },
     {
       "code": "IRQ",
@@ -1921,14 +2272,14 @@
       "games": 3,
       "goals_for": 1,
       "goals_against": 12,
-      "xg_for": 1.4278317776351688,
-      "xg_against": 9.441907413514858,
+      "xg_for": 2.53,
+      "xg_against": 9.34,
       "wins": 0,
       "draws": 0,
       "losses": 3,
       "points": 0,
       "expected_points": 0.574773222667684,
-      "big_chances_created": 1,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1936,8 +2287,8 @@
           "date": "2026-06-16",
           "gf": 1,
           "ga": 4,
-          "xgf": 0.45,
-          "xga": 2.7,
+          "xgf": 1.55,
+          "xga": 2.6,
           "result": "L",
           "p_win": 0.025
         },
@@ -1964,8 +2315,21 @@
       ],
       "xpts": 0.57,
       "delta_pts": -0.57,
-      "xgf": 0.48,
-      "xga": 3.15
+      "xgf": 0.84,
+      "xga": 3.11,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.7,
+        "pass_accuracy": 81.2,
+        "avg_distance_km": 6.84,
+        "sprints": 403.0,
+        "forced_turnovers": 40.7,
+        "linebreaks_completed": 80.7,
+        "linebreaks_attempted": 148.3,
+        "top_speed": 33.7,
+        "shot_accuracy": 9.5
+      },
+      "dgf_efi": -0.37
     },
     {
       "code": "JAP",
@@ -1973,14 +2337,14 @@
       "games": 4,
       "goals_for": 8,
       "goals_against": 5,
-      "xg_for": 4.745485248425974,
-      "xg_against": 3.9343791958712444,
+      "xg_for": 4.563996745611008,
+      "xg_against": 4.743795499329696,
       "wins": 1,
       "draws": 2,
       "losses": 1,
       "points": 5,
       "expected_points": 5.589921119686635,
-      "big_chances_created": 0,
+      "big_chances_created": 4,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -1998,8 +2362,8 @@
           "date": "2026-06-21",
           "gf": 4,
           "ga": 0,
-          "xgf": 1.85,
-          "xga": 0.66,
+          "xgf": 2.09,
+          "xga": 0.15,
           "result": "W",
           "p_win": 0.629
         },
@@ -2018,16 +2382,29 @@
           "date": "2026-06-29",
           "gf": 1,
           "ga": 2,
-          "xgf": 0.74,
-          "xga": 1.65,
+          "xgf": 0.31,
+          "xga": 2.96,
           "result": "L",
           "p_win": 0.131
         }
       ],
       "xpts": 5.59,
       "delta_pts": -0.59,
-      "xgf": 1.19,
-      "xga": 0.98
+      "xgf": 1.14,
+      "xga": 1.19,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.79,
+        "pass_accuracy": 86.4,
+        "avg_distance_km": 6.98,
+        "sprints": 417.2,
+        "forced_turnovers": 34.8,
+        "linebreaks_completed": 92.8,
+        "linebreaks_attempted": 148.2,
+        "top_speed": 35.0,
+        "shot_accuracy": 34.4
+      },
+      "dgf_efi": 1.21
     },
     {
       "code": "NZE",
@@ -2079,7 +2456,20 @@
       "xpts": 1.59,
       "delta_pts": -0.59,
       "xgf": 1.37,
-      "xga": 2.92
+      "xga": 2.92,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.83,
+        "pass_accuracy": 83.3,
+        "avg_distance_km": 7.27,
+        "sprints": 497.3,
+        "forced_turnovers": 39.3,
+        "linebreaks_completed": 101.0,
+        "linebreaks_attempted": 163.7,
+        "top_speed": 34.6,
+        "shot_accuracy": 48.4
+      },
+      "dgf_efi": 0.5
     },
     {
       "code": "AUS",
@@ -2087,14 +2477,14 @@
       "games": 4,
       "goals_for": 3,
       "goals_against": 3,
-      "xg_for": 4.246299769828102,
-      "xg_against": 3.876339087121793,
+      "xg_for": 7.0,
+      "xg_against": 10.17,
       "wins": 1,
       "draws": 2,
       "losses": 1,
       "points": 5,
       "expected_points": 5.602602839895456,
-      "big_chances_created": 0,
+      "big_chances_created": 5,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2102,8 +2492,8 @@
           "date": "2026-06-14",
           "gf": 2,
           "ga": 0,
-          "xgf": 1.25,
-          "xga": 0.96,
+          "xgf": 0.97,
+          "xga": 2.77,
           "result": "W",
           "p_win": 0.39
         },
@@ -2132,16 +2522,29 @@
           "date": "2026-07-03",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.34,
-          "xga": 0.9,
+          "xgf": 4.38,
+          "xga": 5.39,
           "result": "D",
           "p_win": 0.431
         }
       ],
       "xpts": 5.6,
       "delta_pts": -0.6,
-      "xgf": 1.06,
-      "xga": 0.97
+      "xgf": 1.75,
+      "xga": 2.54,
+      "efi": {
+        "games": 4,
+        "xg_official": 0.68,
+        "pass_accuracy": 81.1,
+        "avg_distance_km": 7.96,
+        "sprints": 475.0,
+        "forced_turnovers": 43.5,
+        "linebreaks_completed": 94.5,
+        "linebreaks_attempted": 162.0,
+        "top_speed": 36.7,
+        "shot_accuracy": 31.0
+      },
+      "dgf_efi": 0.07
     },
     {
       "code": "HAI",
@@ -2149,8 +2552,8 @@
       "games": 3,
       "goals_for": 2,
       "goals_against": 8,
-      "xg_for": 2.5350729109258836,
-      "xg_against": 9.394528166741843,
+      "xg_for": 2.66,
+      "xg_against": 7.43,
       "wins": 0,
       "draws": 0,
       "losses": 3,
@@ -2174,8 +2577,8 @@
           "date": "2026-06-20",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.29,
-          "xga": 4.24,
+          "xgf": 0.41,
+          "xga": 2.28,
           "result": "L",
           "p_win": 0.002
         },
@@ -2192,8 +2595,21 @@
       ],
       "xpts": 0.85,
       "delta_pts": -0.85,
-      "xgf": 0.85,
-      "xga": 3.13
+      "xgf": 0.89,
+      "xga": 2.48,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.55,
+        "pass_accuracy": 84.5,
+        "avg_distance_km": 7.26,
+        "sprints": 458.7,
+        "forced_turnovers": 37.7,
+        "linebreaks_completed": 88.3,
+        "linebreaks_attempted": 141.0,
+        "top_speed": 34.4,
+        "shot_accuracy": 22.6
+      },
+      "dgf_efi": 0.12
     },
     {
       "code": "CAT",
@@ -2201,14 +2617,14 @@
       "games": 3,
       "goals_for": 2,
       "goals_against": 10,
-      "xg_for": 2.1563205364986473,
-      "xg_against": 7.922380978889232,
+      "xg_for": 3.05,
+      "xg_against": 10.37,
       "wins": 0,
       "draws": 1,
       "losses": 2,
       "points": 1,
       "expected_points": 2.004740248427014,
-      "big_chances_created": 0,
+      "big_chances_created": 3,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2216,8 +2632,8 @@
           "date": "2026-06-13",
           "gf": 1,
           "ga": 1,
-          "xgf": 0.54,
-          "xga": 2.22,
+          "xgf": 0.82,
+          "xga": 4.63,
           "result": "D",
           "p_win": 0.053
         },
@@ -2236,16 +2652,29 @@
           "date": "2026-06-24",
           "gf": 1,
           "ga": 3,
-          "xgf": 1.06,
-          "xga": 1.14,
+          "xgf": 1.68,
+          "xga": 1.18,
           "result": "L",
           "p_win": 0.295
         }
       ],
       "xpts": 2.0,
       "delta_pts": -1.0,
-      "xgf": 0.72,
-      "xga": 2.64
+      "xgf": 1.02,
+      "xga": 3.46,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.63,
+        "pass_accuracy": 78.1,
+        "avg_distance_km": 6.35,
+        "sprints": 359.3,
+        "forced_turnovers": 33.7,
+        "linebreaks_completed": 69.3,
+        "linebreaks_attempted": 146.3,
+        "top_speed": 33.4,
+        "shot_accuracy": 35.3
+      },
+      "dgf_efi": 0.04
     },
     {
       "code": "BRA",
@@ -2253,14 +2682,14 @@
       "games": 5,
       "goals_for": 10,
       "goals_against": 4,
-      "xg_for": 13.201747047420044,
-      "xg_against": 3.943740313233328,
+      "xg_for": 13.09,
+      "xg_against": 5.51,
       "wins": 3,
       "draws": 1,
       "losses": 1,
       "points": 10,
       "expected_points": 11.056638039266486,
-      "big_chances_created": 4,
+      "big_chances_created": 21,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2268,8 +2697,8 @@
           "date": "2026-06-13",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.43,
-          "xga": 0.85,
+          "xgf": 1.26,
+          "xga": 1.7,
           "result": "D",
           "p_win": 0.468
         },
@@ -2278,8 +2707,8 @@
           "date": "2026-06-20",
           "gf": 3,
           "ga": 0,
-          "xgf": 4.24,
-          "xga": 0.29,
+          "xgf": 2.28,
+          "xga": 0.41,
           "result": "W",
           "p_win": 0.961
         },
@@ -2288,8 +2717,8 @@
           "date": "2026-06-24",
           "gf": 3,
           "ga": 0,
-          "xgf": 2.79,
-          "xga": 0.43,
+          "xgf": 3.49,
+          "xga": 1.45,
           "result": "W",
           "p_win": 0.844
         },
@@ -2298,8 +2727,8 @@
           "date": "2026-06-29",
           "gf": 2,
           "ga": 1,
-          "xgf": 1.65,
-          "xga": 0.74,
+          "xgf": 2.96,
+          "xga": 0.31,
           "result": "W",
           "p_win": 0.558
         },
@@ -2316,8 +2745,21 @@
       ],
       "xpts": 11.06,
       "delta_pts": -1.06,
-      "xgf": 2.64,
-      "xga": 0.79
+      "xgf": 2.62,
+      "xga": 1.1,
+      "efi": {
+        "games": 5,
+        "xg_official": 2.18,
+        "pass_accuracy": 89.8,
+        "avg_distance_km": 7.2,
+        "sprints": 422.0,
+        "forced_turnovers": 37.2,
+        "linebreaks_completed": 112.8,
+        "linebreaks_attempted": 161.8,
+        "top_speed": 34.2,
+        "shot_accuracy": 39.7
+      },
+      "dgf_efi": -0.18
     },
     {
       "code": "JOR",
@@ -2325,14 +2767,14 @@
       "games": 3,
       "goals_for": 3,
       "goals_against": 8,
-      "xg_for": 1.5599143516341316,
-      "xg_against": 8.218605298794849,
+      "xg_for": 2.69,
+      "xg_against": 6.970000000000001,
       "wins": 0,
       "draws": 0,
       "losses": 3,
       "points": 0,
       "expected_points": 1.140449075023199,
-      "big_chances_created": 0,
+      "big_chances_created": 2,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2340,8 +2782,8 @@
           "date": "2026-06-17",
           "gf": 1,
           "ga": 3,
-          "xgf": 0.64,
-          "xga": 1.89,
+          "xgf": 1.09,
+          "xga": 2.4,
           "result": "L",
           "p_win": 0.089
         },
@@ -2350,8 +2792,8 @@
           "date": "2026-06-23",
           "gf": 1,
           "ga": 2,
-          "xgf": 0.66,
-          "xga": 1.82,
+          "xgf": 0.97,
+          "xga": 2.43,
           "result": "L",
           "p_win": 0.099
         },
@@ -2360,16 +2802,29 @@
           "date": "2026-06-28",
           "gf": 1,
           "ga": 3,
-          "xgf": 0.26,
-          "xga": 4.5,
+          "xgf": 0.63,
+          "xga": 2.14,
           "result": "L",
           "p_win": 0.001
         }
       ],
       "xpts": 1.14,
       "delta_pts": -1.14,
-      "xgf": 0.52,
-      "xga": 2.74
+      "xgf": 0.9,
+      "xga": 2.32,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.62,
+        "pass_accuracy": 75.8,
+        "avg_distance_km": 7.15,
+        "sprints": 454.0,
+        "forced_turnovers": 46.3,
+        "linebreaks_completed": 79.3,
+        "linebreaks_attempted": 145.0,
+        "top_speed": 34.6,
+        "shot_accuracy": 37.5
+      },
+      "dgf_efi": 0.38
     },
     {
       "code": "IRA",
@@ -2421,7 +2876,20 @@
       "xpts": 4.33,
       "delta_pts": -1.33,
       "xgf": 2.04,
-      "xga": 1.85
+      "xga": 1.85,
+      "efi": {
+        "games": 3,
+        "xg_official": 1.52,
+        "pass_accuracy": 77.5,
+        "avg_distance_km": 7.65,
+        "sprints": 449.0,
+        "forced_turnovers": 44.0,
+        "linebreaks_completed": 74.3,
+        "linebreaks_attempted": 150.3,
+        "top_speed": 34.0,
+        "shot_accuracy": 27.0
+      },
+      "dgf_efi": -0.52
     },
     {
       "code": "PAN",
@@ -2473,7 +2941,20 @@
       "xpts": 1.47,
       "delta_pts": -1.47,
       "xgf": 0.83,
-      "xga": 2.05
+      "xga": 2.05,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.73,
+        "pass_accuracy": 82.5,
+        "avg_distance_km": 7.32,
+        "sprints": 457.3,
+        "forced_turnovers": 49.0,
+        "linebreaks_completed": 105.0,
+        "linebreaks_attempted": 184.0,
+        "top_speed": 34.1,
+        "shot_accuracy": 21.9
+      },
+      "dgf_efi": -0.73
     },
     {
       "code": "TCH",
@@ -2481,14 +2962,14 @@
       "games": 3,
       "goals_for": 2,
       "goals_against": 6,
-      "xg_for": 2.909180710404402,
-      "xg_against": 6.27505144257902,
+      "xg_for": 4.24,
+      "xg_against": 6.8,
       "wins": 0,
       "draws": 1,
       "losses": 2,
       "points": 1,
       "expected_points": 2.5779162638318676,
-      "big_chances_created": 1,
+      "big_chances_created": 4,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2506,8 +2987,8 @@
           "date": "2026-06-18",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.32,
-          "xga": 0.92,
+          "xgf": 2.13,
+          "xga": 1.78,
           "result": "D",
           "p_win": 0.42
         },
@@ -2516,16 +2997,29 @@
           "date": "2026-06-25",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.42,
-          "xga": 2.88,
+          "xgf": 0.94,
+          "xga": 2.54,
           "result": "L",
           "p_win": 0.019
         }
       ],
       "xpts": 2.58,
       "delta_pts": -1.58,
-      "xgf": 0.97,
-      "xga": 2.09
+      "xgf": 1.41,
+      "xga": 2.27,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.81,
+        "pass_accuracy": 79.3,
+        "avg_distance_km": 7.32,
+        "sprints": 460.3,
+        "forced_turnovers": 39.7,
+        "linebreaks_completed": 87.7,
+        "linebreaks_attempted": 156.7,
+        "top_speed": 34.0,
+        "shot_accuracy": 23.5
+      },
+      "dgf_efi": -0.14
     },
     {
       "code": "UZB",
@@ -2533,8 +3027,8 @@
       "games": 3,
       "goals_for": 2,
       "goals_against": 11,
-      "xg_for": 2.2222642628447824,
-      "xg_against": 6.639402120972943,
+      "xg_for": 2.7453746359801707,
+      "xg_against": 7.315622697486642,
       "wins": 0,
       "draws": 0,
       "losses": 3,
@@ -2558,8 +3052,8 @@
           "date": "2026-06-23",
           "gf": 0,
           "ga": 5,
-          "xgf": 0.41,
-          "xga": 2.97,
+          "xgf": 0.93,
+          "xga": 3.65,
           "result": "L",
           "p_win": 0.016
         },
@@ -2576,8 +3070,21 @@
       ],
       "xpts": 1.62,
       "delta_pts": -1.62,
-      "xgf": 0.74,
-      "xga": 2.21
+      "xgf": 0.92,
+      "xga": 2.44,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.57,
+        "pass_accuracy": 78.2,
+        "avg_distance_km": 7.17,
+        "sprints": 450.0,
+        "forced_turnovers": 44.7,
+        "linebreaks_completed": 85.3,
+        "linebreaks_attempted": 167.3,
+        "top_speed": 36.5,
+        "shot_accuracy": 27.8
+      },
+      "dgf_efi": 0.1
     },
     {
       "code": "COR",
@@ -2629,7 +3136,20 @@
       "xpts": 4.64,
       "delta_pts": -1.64,
       "xgf": 1.68,
-      "xga": 1.23
+      "xga": 1.23,
+      "efi": {
+        "games": 3,
+        "xg_official": 1.13,
+        "pass_accuracy": 89.0,
+        "avg_distance_km": 6.98,
+        "sprints": 432.7,
+        "forced_turnovers": 35.3,
+        "linebreaks_completed": 114.3,
+        "linebreaks_attempted": 175.7,
+        "top_speed": 35.2,
+        "shot_accuracy": 34.4
+      },
+      "dgf_efi": -0.46
     },
     {
       "code": "POR",
@@ -2637,14 +3157,14 @@
       "games": 5,
       "goals_for": 8,
       "goals_against": 3,
-      "xg_for": 9.467420745854287,
-      "xg_against": 3.944839978880541,
+      "xg_for": 8.090982714574253,
+      "xg_against": 5.385625921699177,
       "wins": 2,
       "draws": 2,
       "losses": 1,
       "points": 8,
       "expected_points": 9.782311071542182,
-      "big_chances_created": 0,
+      "big_chances_created": 8,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2652,8 +3172,8 @@
           "date": "2026-06-17",
           "gf": 1,
           "ga": 1,
-          "xgf": 2.83,
-          "xga": 0.43,
+          "xgf": 0.62,
+          "xga": 0.78,
           "result": "D",
           "p_win": 0.85
         },
@@ -2662,8 +3182,8 @@
           "date": "2026-06-23",
           "gf": 5,
           "ga": 0,
-          "xgf": 2.97,
-          "xga": 0.41,
+          "xgf": 3.65,
+          "xga": 0.93,
           "result": "W",
           "p_win": 0.869
         },
@@ -2692,16 +3212,29 @@
           "date": "2026-07-06",
           "gf": 0,
           "ga": 1,
-          "xgf": 0.89,
-          "xga": 1.36,
+          "xgf": 1.04,
+          "xga": 1.93,
           "result": "L",
           "p_win": 0.206
         }
       ],
       "xpts": 9.78,
       "delta_pts": -1.78,
-      "xgf": 1.89,
-      "xga": 0.79
+      "xgf": 1.62,
+      "xga": 1.08,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.28,
+        "pass_accuracy": 90.1,
+        "avg_distance_km": 7.01,
+        "sprints": 426.8,
+        "forced_turnovers": 37.6,
+        "linebreaks_completed": 135.4,
+        "linebreaks_attempted": 188.6,
+        "top_speed": 35.9,
+        "shot_accuracy": 27.4
+      },
+      "dgf_efi": 0.32
     },
     {
       "code": "TUN",
@@ -2709,8 +3242,8 @@
       "games": 3,
       "goals_for": 2,
       "goals_against": 12,
-      "xg_for": 1.5202556221142485,
-      "xg_against": 6.6115310667816685,
+      "xg_for": 1.0147743935763782,
+      "xg_against": 6.855559058248258,
       "wins": 0,
       "draws": 0,
       "losses": 3,
@@ -2734,8 +3267,8 @@
           "date": "2026-06-21",
           "gf": 0,
           "ga": 4,
-          "xgf": 0.66,
-          "xga": 1.85,
+          "xgf": 0.15,
+          "xga": 2.09,
           "result": "L",
           "p_win": 0.096
         },
@@ -2752,8 +3285,21 @@
       ],
       "xpts": 1.8,
       "delta_pts": -1.8,
-      "xgf": 0.51,
-      "xga": 2.2
+      "xgf": 0.34,
+      "xga": 2.29,
+      "efi": {
+        "games": 3,
+        "xg_official": 0.37,
+        "pass_accuracy": 80.3,
+        "avg_distance_km": 6.94,
+        "sprints": 404.3,
+        "forced_turnovers": 36.3,
+        "linebreaks_completed": 75.7,
+        "linebreaks_attempted": 135.0,
+        "top_speed": 34.8,
+        "shot_accuracy": 33.3
+      },
+      "dgf_efi": 0.3
     },
     {
       "code": "EQU",
@@ -2761,14 +3307,14 @@
       "games": 4,
       "goals_for": 2,
       "goals_against": 4,
-      "xg_for": 7.405915884802166,
-      "xg_against": 4.891014907946119,
+      "xg_for": 8.16008168064395,
+      "xg_against": 4.646622743023284,
       "wins": 1,
       "draws": 1,
       "losses": 2,
       "points": 4,
       "expected_points": 5.858294161790743,
-      "big_chances_created": 7,
+      "big_chances_created": 9,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2796,8 +3342,8 @@
           "date": "2026-06-25",
           "gf": 2,
           "ga": 1,
-          "xgf": 0.74,
-          "xga": 1.64,
+          "xgf": 1.49,
+          "xga": 1.4,
           "result": "W",
           "p_win": 0.132
         },
@@ -2814,8 +3360,21 @@
       ],
       "xpts": 5.86,
       "delta_pts": -1.86,
-      "xgf": 1.85,
-      "xga": 1.22
+      "xgf": 2.04,
+      "xga": 1.16,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.47,
+        "pass_accuracy": 86.5,
+        "avg_distance_km": 6.89,
+        "sprints": 448.2,
+        "forced_turnovers": 44.0,
+        "linebreaks_completed": 109.2,
+        "linebreaks_attempted": 177.0,
+        "top_speed": 35.5,
+        "shot_accuracy": 37.7
+      },
+      "dgf_efi": -0.97
     },
     {
       "code": "SEN",
@@ -2823,14 +3382,14 @@
       "games": 4,
       "goals_for": 10,
       "goals_against": 9,
-      "xg_for": 7.977738512273092,
-      "xg_against": 6.4375496974001125,
+      "xg_for": 10.24,
+      "xg_against": 7.880000000000001,
       "wins": 1,
       "draws": 0,
       "losses": 3,
       "points": 3,
       "expected_points": 5.259883160323824,
-      "big_chances_created": 10,
+      "big_chances_created": 16,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2868,16 +3427,29 @@
           "date": "2026-07-01",
           "gf": 2,
           "ga": 3,
-          "xgf": 0.98,
-          "xga": 1.24,
+          "xgf": 3.24,
+          "xga": 2.68,
           "result": "L",
           "p_win": 0.252
         }
       ],
       "xpts": 5.26,
       "delta_pts": -2.26,
-      "xgf": 1.99,
-      "xga": 1.61
+      "xgf": 2.56,
+      "xga": 1.97,
+      "efi": {
+        "games": 4,
+        "xg_official": 1.81,
+        "pass_accuracy": 88.0,
+        "avg_distance_km": 7.58,
+        "sprints": 502.5,
+        "forced_turnovers": 41.2,
+        "linebreaks_completed": 132.2,
+        "linebreaks_attempted": 191.0,
+        "top_speed": 34.7,
+        "shot_accuracy": 32.4
+      },
+      "dgf_efi": 0.69
     },
     {
       "code": "EUA",
@@ -2885,14 +3457,14 @@
       "games": 5,
       "goals_for": 11,
       "goals_against": 8,
-      "xg_for": 8.858077517045638,
-      "xg_against": 6.392475518929513,
+      "xg_for": 9.139999999999999,
+      "xg_against": 6.89,
       "wins": 3,
       "draws": 0,
       "losses": 2,
       "points": 9,
       "expected_points": 11.373731057525971,
-      "big_chances_created": 8,
+      "big_chances_created": 12,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2900,8 +3472,8 @@
           "date": "2026-06-13",
           "gf": 4,
           "ga": 1,
-          "xgf": 2.41,
-          "xga": 0.5,
+          "xgf": 2.69,
+          "xga": 1.0,
           "result": "W",
           "p_win": 0.778
         },
@@ -2948,8 +3520,21 @@
       ],
       "xpts": 11.37,
       "delta_pts": -2.37,
-      "xgf": 1.77,
-      "xga": 1.28
+      "xgf": 1.83,
+      "xga": 1.38,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.27,
+        "pass_accuracy": 86.5,
+        "avg_distance_km": 7.73,
+        "sprints": 489.2,
+        "forced_turnovers": 44.0,
+        "linebreaks_completed": 130.8,
+        "linebreaks_attempted": 193.0,
+        "top_speed": 35.6,
+        "shot_accuracy": 32.2
+      },
+      "dgf_efi": 0.93
     },
     {
       "code": "CAN",
@@ -2957,14 +3542,14 @@
       "games": 5,
       "goals_for": 9,
       "goals_against": 6,
-      "xg_for": 10.9393257482138,
-      "xg_against": 3.858823270730813,
+      "xg_for": 11.71,
+      "xg_against": 4.4399999999999995,
       "wins": 2,
       "draws": 1,
       "losses": 2,
       "points": 7,
       "expected_points": 9.53146114429069,
-      "big_chances_created": 10,
+      "big_chances_created": 16,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -2972,8 +3557,8 @@
           "date": "2026-06-12",
           "gf": 1,
           "ga": 1,
-          "xgf": 2.21,
-          "xga": 0.55,
+          "xgf": 1.63,
+          "xga": 1.13,
           "result": "D",
           "p_win": 0.733
         },
@@ -2992,8 +3577,8 @@
           "date": "2026-06-24",
           "gf": 1,
           "ga": 2,
-          "xgf": 1.13,
-          "xga": 1.07,
+          "xgf": 2.31,
+          "xga": 1.41,
           "result": "L",
           "p_win": 0.33
         },
@@ -3012,16 +3597,29 @@
           "date": "2026-07-04",
           "gf": 0,
           "ga": 3,
-          "xgf": 0.89,
-          "xga": 1.36,
+          "xgf": 1.06,
+          "xga": 1.02,
           "result": "L",
           "p_win": 0.206
         }
       ],
       "xpts": 9.53,
       "delta_pts": -2.53,
-      "xgf": 2.19,
-      "xga": 0.77
+      "xgf": 2.34,
+      "xga": 0.89,
+      "efi": {
+        "games": 5,
+        "xg_official": 1.8,
+        "pass_accuracy": 82.1,
+        "avg_distance_km": 7.13,
+        "sprints": 512.0,
+        "forced_turnovers": 45.6,
+        "linebreaks_completed": 109.2,
+        "linebreaks_attempted": 168.8,
+        "top_speed": 35.2,
+        "shot_accuracy": 39.5
+      },
+      "dgf_efi": 0.0
     },
     {
       "code": "ALE",
@@ -3029,14 +3627,14 @@
       "games": 4,
       "goals_for": 11,
       "goals_against": 5,
-      "xg_for": 10.444127361004067,
-      "xg_against": 3.034630577563931,
+      "xg_for": 15.559999999999999,
+      "xg_against": 9.7,
       "wins": 2,
       "draws": 1,
       "losses": 1,
       "points": 7,
       "expected_points": 9.593562578729768,
-      "big_chances_created": 5,
+      "big_chances_created": 21,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -3044,8 +3642,8 @@
           "date": "2026-06-14",
           "gf": 7,
           "ga": 1,
-          "xgf": 3.68,
-          "xga": 0.33,
+          "xgf": 4.56,
+          "xga": 0.56,
           "result": "W",
           "p_win": 0.934
         },
@@ -3064,8 +3662,8 @@
           "date": "2026-06-25",
           "gf": 1,
           "ga": 2,
-          "xgf": 1.64,
-          "xga": 0.74,
+          "xgf": 1.4,
+          "xga": 1.49,
           "result": "L",
           "p_win": 0.558
         },
@@ -3074,16 +3672,29 @@
           "date": "2026-06-29",
           "gf": 1,
           "ga": 1,
-          "xgf": 2.33,
-          "xga": 0.52,
+          "xgf": 6.81,
+          "xga": 6.2,
           "result": "D",
           "p_win": 0.76
         }
       ],
       "xpts": 9.59,
       "delta_pts": -2.59,
-      "xgf": 2.61,
-      "xga": 0.76
+      "xgf": 3.89,
+      "xga": 2.42,
+      "efi": {
+        "games": 4,
+        "xg_official": 2.16,
+        "pass_accuracy": 89.4,
+        "avg_distance_km": 7.83,
+        "sprints": 495.0,
+        "forced_turnovers": 47.2,
+        "linebreaks_completed": 149.0,
+        "linebreaks_attempted": 198.5,
+        "top_speed": 35.0,
+        "shot_accuracy": 37.8
+      },
+      "dgf_efi": 0.59
     },
     {
       "code": "URU",
@@ -3091,14 +3702,14 @@
       "games": 3,
       "goals_for": 3,
       "goals_against": 4,
-      "xg_for": 3.8989309688991796,
-      "xg_against": 2.4505594206414485,
+      "xg_for": 4.51,
+      "xg_against": 2.67,
       "wins": 0,
       "draws": 2,
       "losses": 1,
       "points": 2,
       "expected_points": 5.1135228791996346,
-      "big_chances_created": 2,
+      "big_chances_created": 4,
       "big_chances_conceded": 0,
       "matches": [
         {
@@ -3106,8 +3717,8 @@
           "date": "2026-06-15",
           "gf": 1,
           "ga": 1,
-          "xgf": 1.92,
-          "xga": 0.63,
+          "xgf": 2.53,
+          "xga": 0.85,
           "result": "D",
           "p_win": 0.653
         },
@@ -3134,8 +3745,21 @@
       ],
       "xpts": 5.11,
       "delta_pts": -3.11,
-      "xgf": 1.3,
-      "xga": 0.82
+      "xgf": 1.5,
+      "xga": 0.89,
+      "efi": {
+        "games": 3,
+        "xg_official": 1.32,
+        "pass_accuracy": 86.6,
+        "avg_distance_km": 7.5,
+        "sprints": 482.7,
+        "forced_turnovers": 44.3,
+        "linebreaks_completed": 120.3,
+        "linebreaks_attempted": 175.0,
+        "top_speed": 34.9,
+        "shot_accuracy": 26.5
+      },
+      "dgf_efi": -0.32
     }
   ],
   "matches": [
@@ -3150,29 +3774,40 @@
       "pA": 0.01,
       "lam": 3.29,
       "mu": 0.37,
-      "home_xg": 3.29,
-      "away_xg": 0.37,
+      "home_xg": 1.87,
+      "away_xg": 0.18,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 16,
+      "away_shots": 3,
+      "home_sot": 10,
+      "away_sot": 2,
+      "home_poss": 59.2,
+      "away_poss": 40.8,
+      "home_big_chances": 2,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "8",
+          "player": "Julián Quiñones",
+          "type": "regular"
+        },
+        {
+          "min": "66",
+          "player": "Raúl Jiménez",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (90%). Final: 2–0.",
-        "🧱 Mexico underperformed xG (2 goals vs 3.3 xG)."
+        "💥 Mexico created 2 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3243,29 +3878,42 @@
       "pA": 0.054,
       "lam": 2.21,
       "mu": 0.55,
-      "home_xg": 2.21,
-      "away_xg": 0.55,
+      "home_xg": 1.63,
+      "away_xg": 1.13,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 13,
+      "away_shots": 8,
+      "home_sot": 8,
+      "away_sot": 4,
+      "home_poss": 55.4,
+      "away_poss": 44.6,
+      "home_big_chances": 2,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "77",
+          "player": "Cyle Larin",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "20",
+          "player": "Jovo Lukic",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
         "🚨 **Upset**: model predicted Canada win (73%) but ended 1–1.",
-        "🧱 Canada underperformed xG (1 goals vs 2.2 xG)."
+        "💥 Canada created 2 big chances.",
+        "💥 Bosnia & Herzegovina created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3280,29 +3928,59 @@
       "pA": 0.04,
       "lam": 2.41,
       "mu": 0.5,
-      "home_xg": 2.41,
-      "away_xg": 0.5,
+      "home_xg": 2.69,
+      "away_xg": 1.0,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 16,
+      "away_shots": 10,
+      "home_sot": 10,
+      "away_sot": 7,
+      "home_poss": 61.7,
+      "away_poss": 38.3,
+      "home_big_chances": 4,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "30",
+          "player": "Folarin Balogun",
+          "type": "regular"
+        },
+        {
+          "min": "49",
+          "player": "Folarin Balogun",
+          "type": "regular"
+        },
+        {
+          "min": "97",
+          "player": "Giovanni Reyna",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "6",
+          "player": "Damián Bobadilla",
+          "type": "regular"
+        },
+        {
+          "min": "72",
+          "player": "Mauricio",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (78%). Final: 4–1.",
-        "⚡ USA outscored xG (4 goals vs 2.4 xG) — clinical finishing."
+        "⚡ USA outscored xG (4 goals vs 2.7 xG) — clinical finishing.",
+        "💥 USA created 4 big chances.",
+        "💥 Paraguay created 1 big chance.",
+        "🎯 USA dominated possession (62%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3317,29 +3995,43 @@
       "pA": 0.736,
       "lam": 0.54,
       "mu": 2.22,
-      "home_xg": 0.54,
-      "away_xg": 2.22,
+      "home_xg": 0.82,
+      "away_xg": 4.63,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 6,
+      "away_shots": 27,
+      "home_sot": 3,
+      "away_sot": 17,
+      "home_poss": 36.5,
+      "away_poss": 63.5,
+      "home_big_chances": 1,
+      "away_big_chances": 6,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "16",
+          "player": "Breel Embolo",
+          "type": "penalty"
+        },
+        {
+          "min": "93",
+          "player": "Miro Muheim",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
         "🚨 **Upset**: model predicted Switzerland win (74%) but ended 1–1.",
-        "🧱 Switzerland underperformed xG (1 goals vs 2.2 xG)."
+        "🧱 Switzerland underperformed xG (1 goals vs 4.6 xG).",
+        "💥 Qatar created 1 big chance.",
+        "💥 Switzerland created 6 big chances.",
+        "🎯 Switzerland dominated possession (64%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3354,28 +4046,42 @@
       "pA": 0.187,
       "lam": 1.43,
       "mu": 0.85,
-      "home_xg": 1.43,
-      "away_xg": 0.85,
+      "home_xg": 1.26,
+      "away_xg": 1.7,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 12,
+      "away_shots": 14,
+      "home_sot": 8,
+      "away_sot": 9,
+      "home_poss": 50.6,
+      "away_poss": 49.4,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "31",
+          "player": "Vinícius Júnior",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "20",
+          "player": "Ismael Saibari",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
-        "🚨 **Upset**: model predicted Brazil win (47%) but ended 1–1."
+        "🚨 **Upset**: model predicted Brazil win (47%) but ended 1–1.",
+        "💥 Brazil created 1 big chance.",
+        "💥 Morocco created 2 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3435,29 +4141,44 @@
       "pA": 0.245,
       "lam": 1.25,
       "mu": 0.96,
-      "home_xg": 1.25,
-      "away_xg": 0.96,
+      "home_xg": 0.97,
+      "away_xg": 2.77,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 9,
+      "away_shots": 30,
+      "home_sot": 5,
+      "away_sot": 20,
+      "home_poss": 35.1,
+      "away_poss": 64.9,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "26",
+          "player": "Nestory Irankunda",
+          "type": "regular"
+        },
+        {
+          "min": "74",
+          "player": "Connor Metcalfe",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (39%). Final: 2–0.",
-        "🧱 Turkey underperformed xG (0 goals vs 1.0 xG)."
+        "⚡ Australia outscored xG (2 goals vs 1.0 xG) — clinical finishing.",
+        "🧱 Turkey underperformed xG (0 goals vs 2.8 xG).",
+        "💥 Australia created 1 big chance.",
+        "💥 Turkey created 2 big chances.",
+        "🎯 Turkey dominated possession (65%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3472,30 +4193,73 @@
       "pA": 0.005,
       "lam": 3.68,
       "mu": 0.33,
-      "home_xg": 3.68,
-      "away_xg": 0.33,
+      "home_xg": 4.56,
+      "away_xg": 0.56,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 26,
+      "away_shots": 8,
+      "home_sot": 20,
+      "away_sot": 2,
+      "home_poss": 59.4,
+      "away_poss": 40.6,
+      "home_big_chances": 6,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "5",
+          "player": "Felix Nmecha",
+          "type": "regular"
+        },
+        {
+          "min": "37",
+          "player": "Nico Schlotterbeck",
+          "type": "regular"
+        },
+        {
+          "min": "46",
+          "player": "Jamal Musiala",
+          "type": "regular"
+        },
+        {
+          "min": "49",
+          "player": "Kai Havertz",
+          "type": "penalty"
+        },
+        {
+          "min": "67",
+          "player": "Nathaniel Brown",
+          "type": "regular"
+        },
+        {
+          "min": "77",
+          "player": "Deniz Undav",
+          "type": "regular"
+        },
+        {
+          "min": "87",
+          "player": "Kai Havertz",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "20",
+          "player": "Livano Comenencia",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (93%). Final: 7–1.",
-        "⚡ Germany outscored xG (7 goals vs 3.7 xG) — clinical finishing.",
+        "⚡ Germany outscored xG (7 goals vs 4.6 xG) — clinical finishing.",
+        "💥 Germany created 6 big chances.",
         "📉 Scoreline (7–1) far more one-sided than model expected (~3.7–0.3)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3770,29 +4534,44 @@
       "pA": 0.653,
       "lam": 0.63,
       "mu": 1.92,
-      "home_xg": 0.63,
-      "away_xg": 1.92,
+      "home_xg": 0.85,
+      "away_xg": 2.53,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 7,
+      "away_shots": 27,
+      "home_sot": 4,
+      "away_sot": 17,
+      "home_poss": 37.6,
+      "away_poss": 62.4,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "40",
+          "player": "Abdulelah Al Amri",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "79",
+          "player": "Maxi Araújo",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
         "🚨 **Upset**: model predicted Uruguay win (65%) but ended 1–1.",
-        "🧱 Uruguay underperformed xG (1 goals vs 1.9 xG)."
+        "🧱 Uruguay underperformed xG (1 goals vs 2.5 xG).",
+        "💥 Saudi Arabia created 1 big chance.",
+        "💥 Uruguay created 2 big chances.",
+        "🎯 Uruguay dominated possession (62%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3928,29 +4707,59 @@
       "pA": 0.831,
       "lam": 0.45,
       "mu": 2.7,
-      "home_xg": 0.45,
-      "away_xg": 2.7,
+      "home_xg": 1.55,
+      "away_xg": 2.6,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 12,
+      "away_shots": 12,
+      "home_sot": 4,
+      "away_sot": 8,
+      "home_poss": 41.6,
+      "away_poss": 58.4,
+      "home_big_chances": 1,
+      "away_big_chances": 5,
+      "home_goals": [
+        {
+          "min": "38",
+          "player": "Aymen Hussein",
+          "type": "regular"
+        },
+        {
+          "min": "95",
+          "player": "Aymen Hussein",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "28",
+          "player": "Erling Haaland",
+          "type": "regular"
+        },
+        {
+          "min": "42",
+          "player": "Erling Haaland",
+          "type": "regular"
+        },
+        {
+          "min": "75",
+          "player": "Leo Østigård",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (83%). Final: 1–4.",
-        "⚡ Norway outscored xG (4 goals vs 2.7 xG) — clinical finishing."
+        "⚡ Norway outscored xG (4 goals vs 2.6 xG) — clinical finishing.",
+        "💥 Iraq created 1 big chance.",
+        "💥 Norway created 5 big chances.",
+        "🎯 Norway: 4 goals from 12 shots (33% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -3965,28 +4774,47 @@
       "pA": 0.028,
       "lam": 2.63,
       "mu": 0.46,
-      "home_xg": 2.63,
-      "away_xg": 0.46,
+      "home_xg": 1.0,
+      "away_xg": 0.43,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 10,
+      "away_shots": 7,
+      "home_sot": 6,
+      "away_sot": 3,
+      "home_poss": 47.6,
+      "away_poss": 52.4,
+      "home_big_chances": 1,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "16",
+          "player": "Lionel Messi",
+          "type": "regular"
+        },
+        {
+          "min": "59",
+          "player": "Lionel Messi",
+          "type": "regular"
+        },
+        {
+          "min": "75",
+          "player": "Lionel Messi",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (82%). Final: 3–0."
+        "✅ **Result matched prediction** (82%). Final: 3–0.",
+        "⚡ Argentina outscored xG (3 goals vs 1.0 xG) — clinical finishing.",
+        "💥 Argentina created 1 big chance.",
+        "🎯 Argentina: 3 goals from 10 shots (30% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4001,29 +4829,51 @@
       "pA": 0.089,
       "lam": 1.89,
       "mu": 0.64,
-      "home_xg": 1.89,
-      "away_xg": 0.64,
+      "home_xg": 2.4,
+      "away_xg": 1.09,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 11,
+      "away_shots": 12,
+      "home_sot": 5,
+      "away_sot": 8,
+      "home_poss": 58.4,
+      "away_poss": 41.6,
+      "home_big_chances": 4,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "20",
+          "player": "Romano Schmid",
+          "type": "regular"
+        },
+        {
+          "min": "101",
+          "player": "Marko Arnautovic",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "49",
+          "player": "Ali Olwan",
+          "type": "regular"
+        },
+        {
+          "min": "75",
+          "player": "Yazan Al Arab",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (64%). Final: 3–1.",
-        "⚡ Austria outscored xG (3 goals vs 1.9 xG) — clinical finishing."
+        "💥 Austria created 4 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4038,29 +4888,42 @@
       "pA": 0.021,
       "lam": 2.83,
       "mu": 0.43,
-      "home_xg": 2.83,
-      "away_xg": 0.43,
+      "home_xg": 0.62,
+      "away_xg": 0.78,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 7,
+      "away_shots": 8,
+      "home_sot": 3,
+      "away_sot": 5,
+      "home_poss": 69.2,
+      "away_poss": 30.8,
+      "home_big_chances": 0,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "5",
+          "player": "João Neves",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "49",
+          "player": "Yoane Wissa",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
         "🚨 **Upset**: model predicted Portugal win (85%) but ended 1–1.",
-        "🧱 Portugal underperformed xG (1 goals vs 2.8 xG)."
+        "💥 DR Congo created 1 big chance.",
+        "🎯 Portugal dominated possession (69%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4242,28 +5105,43 @@
       "pA": 0.221,
       "lam": 1.32,
       "mu": 0.92,
-      "home_xg": 1.32,
-      "away_xg": 0.92,
+      "home_xg": 2.13,
+      "away_xg": 1.78,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 14,
+      "away_shots": 17,
+      "home_sot": 6,
+      "away_sot": 12,
+      "home_poss": 40.8,
+      "away_poss": 59.2,
+      "home_big_chances": 3,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "5",
+          "player": "Michal Sadílek",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "82",
+          "player": "Teboho Mokoena",
+          "type": "penalty"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "DRAW",
       "narrative": [
-        "🚨 **Upset**: model predicted Czechia win (42%) but ended 1–1."
+        "🚨 **Upset**: model predicted Czechia win (42%) but ended 1–1.",
+        "🧱 Czechia underperformed xG (1 goals vs 2.1 xG).",
+        "💥 Czechia created 3 big chances.",
+        "💥 South Africa created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4278,29 +5156,58 @@
       "pA": 0.067,
       "lam": 2.08,
       "mu": 0.58,
-      "home_xg": 2.08,
-      "away_xg": 0.58,
+      "home_xg": 2.28,
+      "away_xg": 0.46,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 13,
+      "away_shots": 5,
+      "home_sot": 10,
+      "away_sot": 4,
+      "home_poss": 59.3,
+      "away_poss": 40.7,
+      "home_big_chances": 3,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "73",
+          "player": "Johan Manzambi",
+          "type": "regular"
+        },
+        {
+          "min": "83",
+          "player": "Rubén Vargas",
+          "type": "regular"
+        },
+        {
+          "min": "89",
+          "player": "Johan Manzambi",
+          "type": "regular"
+        },
+        {
+          "min": "96",
+          "player": "Granit Xhaka",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "92",
+          "player": "Ermin Mahmic",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (70%). Final: 4–1.",
-        "⚡ Switzerland outscored xG (4 goals vs 2.1 xG) — clinical finishing."
+        "⚡ Switzerland outscored xG (4 goals vs 2.3 xG) — clinical finishing.",
+        "💥 Switzerland created 3 big chances.",
+        "🎯 Switzerland: 4 goals from 13 shots (31% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4518,29 +5425,46 @@
       "pA": 0.002,
       "lam": 4.24,
       "mu": 0.29,
-      "home_xg": 4.24,
-      "away_xg": 0.29,
+      "home_xg": 2.28,
+      "away_xg": 0.41,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 8,
+      "away_shots": 7,
+      "home_sot": 6,
+      "away_sot": 4,
+      "home_poss": 55.3,
+      "away_poss": 44.7,
+      "home_big_chances": 5,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "22",
+          "player": "Matheus Cunha",
+          "type": "regular"
+        },
+        {
+          "min": "35",
+          "player": "Matheus Cunha",
+          "type": "regular"
+        },
+        {
+          "min": "47",
+          "player": "Vinícius Júnior",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (96%). Final: 3–0.",
-        "🧱 Brazil underperformed xG (3 goals vs 4.2 xG)."
+        "💥 Brazil created 5 big chances.",
+        "🎯 Brazil: 3 goals from 8 shots (38% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4600,30 +5524,65 @@
       "pA": 0.132,
       "lam": 1.64,
       "mu": 0.74,
-      "home_xg": 1.64,
-      "away_xg": 0.74,
+      "home_xg": 1.7,
+      "away_xg": 1.41,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 10,
+      "away_shots": 16,
+      "home_sot": 8,
+      "away_sot": 11,
+      "home_poss": 50.9,
+      "away_poss": 49.1,
+      "home_big_chances": 3,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "4",
+          "player": "Brian Brobbey",
+          "type": "regular"
+        },
+        {
+          "min": "16",
+          "player": "Brian Brobbey",
+          "type": "regular"
+        },
+        {
+          "min": "46",
+          "player": "Cody Gakpo",
+          "type": "regular"
+        },
+        {
+          "min": "53",
+          "player": "Cody Gakpo",
+          "type": "regular"
+        },
+        {
+          "min": "88",
+          "player": "Crysencio Summerville",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "58",
+          "player": "Anthony Elanga",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (56%). Final: 5–1.",
-        "⚡ Netherlands outscored xG (5 goals vs 1.6 xG) — clinical finishing.",
+        "⚡ Netherlands outscored xG (5 goals vs 1.7 xG) — clinical finishing.",
+        "💥 Netherlands created 3 big chances.",
+        "💥 Sweden created 1 big chance.",
+        "🎯 Netherlands: 5 goals from 10 shots (50% conversion).",
         "📉 Scoreline (5–1) far more one-sided than model expected (~1.6–0.7)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4732,30 +5691,53 @@
       "pA": 0.629,
       "lam": 0.66,
       "mu": 1.85,
-      "home_xg": 0.66,
-      "away_xg": 1.85,
+      "home_xg": 0.15,
+      "away_xg": 2.09,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 2,
+      "away_shots": 11,
+      "home_sot": 1,
+      "away_sot": 8,
+      "home_poss": 41.2,
+      "away_poss": 58.8,
+      "home_big_chances": 0,
+      "away_big_chances": 4,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "3",
+          "player": "Daichi Kamada",
+          "type": "regular"
+        },
+        {
+          "min": "30",
+          "player": "Ayase Ueda",
+          "type": "regular"
+        },
+        {
+          "min": "68",
+          "player": "Junya Ito",
+          "type": "regular"
+        },
+        {
+          "min": "82",
+          "player": "Ayase Ueda",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (63%). Final: 0–4.",
-        "⚡ Japan outscored xG (4 goals vs 1.8 xG) — clinical finishing.",
+        "⚡ Japan outscored xG (4 goals vs 2.1 xG) — clinical finishing.",
+        "💥 Japan created 4 big chances.",
+        "🎯 Japan: 4 goals from 11 shots (36% conversion).",
         "📉 Scoreline (0–4) far more one-sided than model expected (~0.7–1.8)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4770,29 +5752,54 @@
       "pA": 0.01,
       "lam": 3.26,
       "mu": 0.37,
-      "home_xg": 3.26,
-      "away_xg": 0.37,
+      "home_xg": 3.15,
+      "away_xg": 0.59,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 22,
+      "away_shots": 4,
+      "home_sot": 11,
+      "away_sot": 3,
+      "home_poss": 63.4,
+      "away_poss": 36.6,
+      "home_big_chances": 5,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "9",
+          "player": "Lamine Yamal",
+          "type": "regular"
+        },
+        {
+          "min": "20",
+          "player": "Mikel Oyarzabal",
+          "type": "regular"
+        },
+        {
+          "min": "23",
+          "player": "Mikel Oyarzabal",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "48",
+          "player": "Hassan Al Tambakti",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (90%). Final: 4–0.",
+        "⚡ Spain outscored xG (4 goals vs 3.1 xG) — clinical finishing.",
+        "💥 Spain created 5 big chances.",
+        "🎯 Spain dominated possession (63%).",
         "📉 Scoreline (4–0) far more one-sided than model expected (~3.3–0.4)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -4969,28 +5976,41 @@
       "pA": 0.035,
       "lam": 2.49,
       "mu": 0.49,
-      "home_xg": 2.49,
-      "away_xg": 0.49,
+      "home_xg": 2.47,
+      "away_xg": 0.79,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 12,
+      "away_shots": 6,
+      "home_sot": 8,
+      "away_sot": 1,
+      "home_poss": 53.5,
+      "away_poss": 46.5,
+      "home_big_chances": 3,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "37",
+          "player": "Lionel Messi",
+          "type": "regular"
+        },
+        {
+          "min": "94",
+          "player": "Lionel Messi",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (79%). Final: 2–0."
+        "✅ **Result matched prediction** (79%). Final: 2–0.",
+        "💥 Argentina created 3 big chances.",
+        "💥 Austria created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5124,28 +6144,48 @@
       "pA": 0.622,
       "lam": 0.66,
       "mu": 1.82,
-      "home_xg": 0.66,
-      "away_xg": 1.82,
+      "home_xg": 0.97,
+      "away_xg": 2.43,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 8,
+      "away_shots": 17,
+      "home_sot": 4,
+      "away_sot": 13,
+      "home_poss": 35.4,
+      "away_poss": 64.6,
+      "home_big_chances": 1,
+      "away_big_chances": 3,
+      "home_goals": [
+        {
+          "min": "35",
+          "player": "Nizar Al Rashdan",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "68",
+          "player": "Nadhir Benbouali",
+          "type": "regular"
+        },
+        {
+          "min": "81",
+          "player": "Amine Gouiri",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (62%). Final: 1–2."
+        "✅ **Result matched prediction** (62%). Final: 1–2.",
+        "💥 Jordan created 1 big chance.",
+        "💥 Algeria created 3 big chances.",
+        "🎯 Algeria dominated possession (65%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5160,30 +6200,61 @@
       "pA": 0.016,
       "lam": 2.97,
       "mu": 0.41,
-      "home_xg": 2.97,
-      "away_xg": 0.41,
+      "home_xg": 3.65,
+      "away_xg": 0.93,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 17,
+      "away_shots": 8,
+      "home_sot": 12,
+      "away_sot": 6,
+      "home_poss": 61.1,
+      "away_poss": 38.9,
+      "home_big_chances": 7,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "5",
+          "player": "Cristiano Ronaldo",
+          "type": "regular"
+        },
+        {
+          "min": "16",
+          "player": "Nuno Mendes",
+          "type": "regular"
+        },
+        {
+          "min": "38",
+          "player": "Cristiano Ronaldo",
+          "type": "regular"
+        },
+        {
+          "min": "86",
+          "player": "Rafael Leão",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "59",
+          "player": "Abduvokhid Nematov",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (87%). Final: 5–0.",
-        "⚡ Portugal outscored xG (5 goals vs 3.0 xG) — clinical finishing.",
+        "⚡ Portugal outscored xG (5 goals vs 3.6 xG) — clinical finishing.",
+        "🧱 Uzbekistan underperformed xG (0 goals vs 0.9 xG).",
+        "💥 Portugal created 7 big chances.",
+        "🎯 Portugal dominated possession (61%).",
+        "🎯 Portugal: 5 goals from 17 shots (29% conversion).",
         "📉 Scoreline (5–0) far more one-sided than model expected (~3.0–0.4)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5320,29 +6391,49 @@
       "pA": 0.33,
       "lam": 1.07,
       "mu": 1.13,
-      "home_xg": 1.07,
-      "away_xg": 1.13,
+      "home_xg": 1.41,
+      "away_xg": 2.31,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 6,
+      "away_shots": 13,
+      "home_sot": 5,
+      "away_sot": 10,
+      "home_poss": 53.5,
+      "away_poss": 46.5,
+      "home_big_chances": 3,
+      "away_big_chances": 3,
+      "home_goals": [
+        {
+          "min": "45",
+          "player": "Rubén Vargas",
+          "type": "regular"
+        },
+        {
+          "min": "56",
+          "player": "Johan Manzambi",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "75",
+          "player": "Promise David",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted draw (37%) but ended 2–1.",
-        "⚡ Switzerland outscored xG (2 goals vs 1.1 xG) — clinical finishing."
+        "🧱 Canada underperformed xG (1 goals vs 2.3 xG).",
+        "💥 Switzerland created 3 big chances.",
+        "💥 Canada created 3 big chances.",
+        "🎯 Switzerland: 2 goals from 6 shots (33% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5357,29 +6448,53 @@
       "pA": 0.295,
       "lam": 1.14,
       "mu": 1.06,
-      "home_xg": 1.14,
-      "away_xg": 1.06,
+      "home_xg": 1.18,
+      "away_xg": 1.68,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 14,
+      "away_shots": 10,
+      "home_sot": 11,
+      "away_sot": 5,
+      "home_poss": 53.2,
+      "away_poss": 46.8,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "28",
+          "player": "Kerim Alajbegovic",
+          "type": "regular"
+        },
+        {
+          "min": "79",
+          "player": "Ermin Mahmic",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "33",
+          "player": "Mahmoud Abunada",
+          "type": "regular"
+        },
+        {
+          "min": "41",
+          "player": "Hassan Al Haydos",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted draw (37%) but ended 3–1.",
-        "⚡ Bosnia & Herzegovina outscored xG (3 goals vs 1.1 xG) — clinical finishing."
+        "⚡ Bosnia & Herzegovina outscored xG (3 goals vs 1.2 xG) — clinical finishing.",
+        "💥 Bosnia & Herzegovina created 1 big chance.",
+        "💥 Qatar created 2 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5466,28 +6581,47 @@
       "pA": 0.844,
       "lam": 0.43,
       "mu": 2.79,
-      "home_xg": 0.43,
-      "away_xg": 2.79,
+      "home_xg": 1.45,
+      "away_xg": 3.49,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 14,
+      "away_shots": 21,
+      "home_sot": 8,
+      "away_sot": 14,
+      "home_poss": 46.2,
+      "away_poss": 53.8,
+      "home_big_chances": 1,
+      "away_big_chances": 6,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "6",
+          "player": "Vinícius Júnior",
+          "type": "regular"
+        },
+        {
+          "min": "47",
+          "player": "Vinícius Júnior",
+          "type": "regular"
+        },
+        {
+          "min": "59",
+          "player": "Matheus Cunha",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (84%). Final: 0–3."
+        "✅ **Result matched prediction** (84%). Final: 0–3.",
+        "🧱 Scotland underperformed xG (0 goals vs 1.4 xG).",
+        "💥 Scotland created 1 big chance.",
+        "💥 Brazil created 6 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5502,28 +6636,46 @@
       "pA": 0.857,
       "lam": 0.42,
       "mu": 2.88,
-      "home_xg": 0.42,
-      "away_xg": 2.88,
+      "home_xg": 0.94,
+      "away_xg": 2.54,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 13,
+      "away_shots": 11,
+      "home_sot": 5,
+      "away_sot": 7,
+      "home_poss": 50.7,
+      "away_poss": 49.3,
+      "home_big_chances": 0,
+      "away_big_chances": 5,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "54",
+          "player": "Mateo Chávez",
+          "type": "regular"
+        },
+        {
+          "min": "60",
+          "player": "Julián Quiñones",
+          "type": "regular"
+        },
+        {
+          "min": "93",
+          "player": "Álvaro Fidalgo",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (86%). Final: 0–3."
+        "✅ **Result matched prediction** (86%). Final: 0–3.",
+        "🧱 Czechia underperformed xG (0 goals vs 0.9 xG).",
+        "💥 Mexico created 5 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5575,29 +6727,48 @@
       "pA": 0.558,
       "lam": 0.74,
       "mu": 1.64,
-      "home_xg": 0.74,
-      "away_xg": 1.64,
+      "home_xg": 1.49,
+      "away_xg": 1.4,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 7,
+      "away_shots": 11,
+      "home_sot": 5,
+      "away_sot": 8,
+      "home_poss": 42.4,
+      "away_poss": 57.6,
+      "home_big_chances": 2,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "8",
+          "player": "Nilson Angulo",
+          "type": "regular"
+        },
+        {
+          "min": "76",
+          "player": "Gonzalo Plata",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "1",
+          "player": "Leroy Sané",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted Germany win (56%) but ended 2–1.",
-        "⚡ Ecuador outscored xG (2 goals vs 0.7 xG) — clinical finishing."
+        "💥 Ecuador created 2 big chances.",
+        "💥 Germany created 2 big chances.",
+        "🎯 Ecuador: 2 goals from 7 shots (29% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -5612,28 +6783,41 @@
       "pA": 0.681,
       "lam": 0.6,
       "mu": 2.02,
-      "home_xg": 0.6,
-      "away_xg": 2.02,
+      "home_xg": 0.71,
+      "away_xg": 1.56,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 11,
+      "away_shots": 7,
+      "home_sot": 4,
+      "away_sot": 4,
+      "home_poss": 40.4,
+      "away_poss": 59.6,
+      "home_big_chances": 0,
+      "away_big_chances": 3,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "6",
+          "player": "Nicolas Pépé",
+          "type": "regular"
+        },
+        {
+          "min": "63",
+          "player": "Nicolas Pépé",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (68%). Final: 0–2."
+        "✅ **Result matched prediction** (68%). Final: 0–2.",
+        "💥 Ivory Coast created 3 big chances.",
+        "🎯 Ivory Coast: 2 goals from 7 shots (29% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6213,28 +7397,47 @@
       "pA": 0.087,
       "lam": 1.9,
       "mu": 0.64,
-      "home_xg": 1.9,
-      "away_xg": 0.64,
+      "home_xg": 0.5,
+      "away_xg": 0.73,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 8,
+      "away_shots": 6,
+      "home_sot": 7,
+      "away_sot": 3,
+      "home_poss": 53.2,
+      "away_poss": 46.8,
+      "home_big_chances": 0,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "30",
+          "player": "Petar Sucic",
+          "type": "regular"
+        },
+        {
+          "min": "82",
+          "player": "Nikola Vlasic",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "72",
+          "player": "Derrick Luckassen",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (65%). Final: 2–1."
+        "✅ **Result matched prediction** (65%). Final: 2–1.",
+        "⚡ Croatia outscored xG (2 goals vs 0.5 xG) — clinical finishing.",
+        "💥 Ghana created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6324,29 +7527,54 @@
       "pA": 0.97,
       "lam": 0.26,
       "mu": 4.5,
-      "home_xg": 0.26,
-      "away_xg": 4.5,
+      "home_xg": 0.63,
+      "away_xg": 2.14,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 5,
+      "away_shots": 12,
+      "home_sot": 3,
+      "away_sot": 7,
+      "home_poss": 31.3,
+      "away_poss": 68.7,
+      "home_big_chances": 1,
+      "away_big_chances": 3,
+      "home_goals": [
+        {
+          "min": "54",
+          "player": "Mousa Al Tamari",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "18",
+          "player": "Giovani Lo Celso",
+          "type": "regular"
+        },
+        {
+          "min": "30",
+          "player": "Lautaro Martínez",
+          "type": "penalty"
+        },
+        {
+          "min": "79",
+          "player": "Lionel Messi",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (97%). Final: 1–3.",
-        "🧱 Argentina underperformed xG (3 goals vs 4.5 xG)."
+        "⚡ Argentina outscored xG (3 goals vs 2.1 xG) — clinical finishing.",
+        "💥 Jordan created 1 big chance.",
+        "💥 Argentina created 3 big chances.",
+        "🎯 Argentina dominated possession (69%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6479,28 +7707,48 @@
       "pA": 0.131,
       "lam": 1.65,
       "mu": 0.74,
-      "home_xg": 1.65,
-      "away_xg": 0.74,
+      "home_xg": 2.96,
+      "away_xg": 0.31,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 19,
+      "away_shots": 5,
+      "home_sot": 13,
+      "away_sot": 4,
+      "home_poss": 64.1,
+      "away_poss": 35.9,
+      "home_big_chances": 5,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "55",
+          "player": "Casemiro",
+          "type": "regular"
+        },
+        {
+          "min": "95",
+          "player": "Gabriel Martinelli",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "28",
+          "player": "Kaishu Sano",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (56%). Final: 2–1."
+        "✅ **Result matched prediction** (56%). Final: 2–1.",
+        "🧱 Brazil underperformed xG (2 goals vs 3.0 xG).",
+        "💥 Brazil created 5 big chances.",
+        "🎯 Brazil dominated possession (64%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6515,21 +7763,68 @@
       "pA": 0.045,
       "lam": 2.33,
       "mu": 0.52,
-      "home_xg": 2.33,
-      "away_xg": 0.52,
+      "home_xg": 6.81,
+      "away_xg": 6.2,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 27,
+      "away_shots": 13,
+      "home_sot": 19,
+      "away_sot": 10,
+      "home_poss": 66.9,
+      "away_poss": 33.1,
+      "home_big_chances": 8,
+      "away_big_chances": 9,
+      "home_goals": [
+        {
+          "min": "53",
+          "player": "Kai Havertz",
+          "type": "regular"
+        },
+        {
+          "min": "124",
+          "player": "Joshua Kimmich",
+          "type": "penalty"
+        },
+        {
+          "min": "125",
+          "player": "Jamal Musiala",
+          "type": "penalty"
+        },
+        {
+          "min": "129",
+          "player": "Nadiem Amiri",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "41",
+          "player": "Julio Enciso",
+          "type": "regular"
+        },
+        {
+          "min": "123",
+          "player": "Mauricio",
+          "type": "penalty"
+        },
+        {
+          "min": "124",
+          "player": "Gustavo Gómez",
+          "type": "penalty"
+        },
+        {
+          "min": "126",
+          "player": "Matías Galarza",
+          "type": "penalty"
+        },
+        {
+          "min": "131",
+          "player": "José Canale",
+          "type": "penalty"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": true,
       "pens": {
         "home": 3,
@@ -6538,9 +7833,13 @@
       "winner": "AWAY_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted Germany win (76%) but ended 1–1.",
-        "🧱 Germany underperformed xG (1 goals vs 2.3 xG)."
+        "🧱 Germany underperformed xG (1 goals vs 6.8 xG).",
+        "🧱 Paraguay underperformed xG (1 goals vs 6.2 xG).",
+        "💥 Germany created 8 big chances.",
+        "💥 Paraguay created 9 big chances.",
+        "🎯 Germany dominated possession (67%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6555,21 +7854,58 @@
       "pA": 0.27,
       "lam": 1.19,
       "mu": 1.01,
-      "home_xg": 1.19,
-      "away_xg": 1.01,
+      "home_xg": 4.7,
+      "away_xg": 6.03,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 11,
+      "away_shots": 16,
+      "home_sot": 9,
+      "away_sot": 13,
+      "home_poss": 34.0,
+      "away_poss": 66.0,
+      "home_big_chances": 6,
+      "away_big_chances": 9,
+      "home_goals": [
+        {
+          "min": "71",
+          "player": "Cody Gakpo",
+          "type": "regular"
+        },
+        {
+          "min": "120",
+          "player": "Teun Koopmeiners",
+          "type": "penalty"
+        },
+        {
+          "min": "124",
+          "player": "Wout Weghorst",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "90",
+          "player": "Issa Diop",
+          "type": "regular"
+        },
+        {
+          "min": "123",
+          "player": "Soufiane Rahimi",
+          "type": "penalty"
+        },
+        {
+          "min": "125",
+          "player": "Chemsdine Talbi",
+          "type": "penalty"
+        },
+        {
+          "min": "129",
+          "player": "Ismael Saibari",
+          "type": "penalty"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": true,
       "pens": {
         "home": 2,
@@ -6577,9 +7913,14 @@
       },
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (37%). Final: 1–1."
+        "✅ **Result matched prediction** (37%). Final: 1–1.",
+        "🧱 Netherlands underperformed xG (1 goals vs 4.7 xG).",
+        "🧱 Morocco underperformed xG (1 goals vs 6.0 xG).",
+        "💥 Netherlands created 6 big chances.",
+        "💥 Morocco created 9 big chances.",
+        "🎯 Morocco dominated possession (66%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6594,28 +7935,48 @@
       "pA": 0.578,
       "lam": 0.71,
       "mu": 1.7,
-      "home_xg": 0.71,
-      "away_xg": 1.7,
+      "home_xg": 2.09,
+      "away_xg": 2.02,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 14,
+      "away_shots": 9,
+      "home_sot": 5,
+      "away_sot": 7,
+      "home_poss": 46.7,
+      "away_poss": 53.3,
+      "home_big_chances": 3,
+      "away_big_chances": 4,
+      "home_goals": [
+        {
+          "min": "73",
+          "player": "Amad Diallo",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "38",
+          "player": "Antonio Nusa",
+          "type": "regular"
+        },
+        {
+          "min": "85",
+          "player": "Erling Haaland",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (58%). Final: 1–2."
+        "✅ **Result matched prediction** (58%). Final: 1–2.",
+        "🧱 Ivory Coast underperformed xG (1 goals vs 2.1 xG).",
+        "💥 Ivory Coast created 3 big chances.",
+        "💥 Norway created 4 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6630,28 +7991,48 @@
       "pA": 0.027,
       "lam": 2.65,
       "mu": 0.46,
-      "home_xg": 2.65,
-      "away_xg": 0.46,
+      "home_xg": 4.09,
+      "away_xg": 1.06,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 25,
+      "away_shots": 8,
+      "home_sot": 18,
+      "away_sot": 4,
+      "home_poss": 58.1,
+      "away_poss": 41.9,
+      "home_big_chances": 7,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "44",
+          "player": "Kylian Mbappé",
+          "type": "regular"
+        },
+        {
+          "min": "52",
+          "player": "Bradley Barcola",
+          "type": "regular"
+        },
+        {
+          "min": "73",
+          "player": "Kylian Mbappé",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (82%). Final: 3–0."
+        "✅ **Result matched prediction** (82%). Final: 3–0.",
+        "🧱 France underperformed xG (3 goals vs 4.1 xG).",
+        "🧱 Sweden underperformed xG (0 goals vs 1.1 xG).",
+        "💥 France created 7 big chances.",
+        "💥 Sweden created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6772,30 +8153,58 @@
       "pA": 0.252,
       "lam": 1.24,
       "mu": 0.98,
-      "home_xg": 1.24,
-      "away_xg": 0.98,
+      "home_xg": 2.68,
+      "away_xg": 3.24,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 19,
+      "away_shots": 19,
+      "home_sot": 10,
+      "away_sot": 10,
+      "home_poss": 51.3,
+      "away_poss": 48.7,
+      "home_big_chances": 3,
+      "away_big_chances": 6,
+      "home_goals": [
+        {
+          "min": "85",
+          "player": "Romelu Lukaku",
+          "type": "regular"
+        },
+        {
+          "min": "88",
+          "player": "Youri Tielemans",
+          "type": "regular"
+        },
+        {
+          "min": "124",
+          "player": "Youri Tielemans",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "24",
+          "player": "Habib Diarra",
+          "type": "regular"
+        },
+        {
+          "min": "50",
+          "player": "Ismaïla Sarr",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (38%). Final: 3–2.",
-        "⚡ Belgium outscored xG (3 goals vs 1.2 xG) — clinical finishing.",
-        "⚡ Senegal outscored xG (2 goals vs 1.0 xG) — clinical finishing."
+        "🧱 Senegal underperformed xG (2 goals vs 3.2 xG).",
+        "💥 Belgium created 3 big chances.",
+        "💥 Senegal created 6 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -6999,21 +8408,63 @@
       "pA": 0.213,
       "lam": 1.34,
       "mu": 0.9,
-      "home_xg": 1.34,
-      "away_xg": 0.9,
+      "home_xg": 4.38,
+      "away_xg": 5.39,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 20,
+      "away_shots": 19,
+      "home_sot": 14,
+      "away_sot": 14,
+      "home_poss": 44.2,
+      "away_poss": 55.8,
+      "home_big_chances": 4,
+      "away_big_chances": 7,
+      "home_goals": [
+        {
+          "min": "123",
+          "player": "Jackson Irvine",
+          "type": "penalty"
+        },
+        {
+          "min": "125",
+          "player": "Awer Mabil",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "12",
+          "player": "Emam Ashour",
+          "type": "regular"
+        },
+        {
+          "min": "54",
+          "player": "Mohamed Hany",
+          "type": "regular"
+        },
+        {
+          "min": "122",
+          "player": "Mahmoud Saber",
+          "type": "penalty"
+        },
+        {
+          "min": "124",
+          "player": "Ramy Rabia",
+          "type": "penalty"
+        },
+        {
+          "min": "126",
+          "player": "Mohamed Salah",
+          "type": "penalty"
+        },
+        {
+          "min": "128",
+          "player": "Hossam Abdelmaguid",
+          "type": "penalty"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": true,
       "pens": {
         "home": 2,
@@ -7021,9 +8472,13 @@
       },
       "winner": "AWAY_TEAM",
       "narrative": [
-        "🚨 **Upset**: model predicted Australia win (43%) but ended 1–1."
+        "🚨 **Upset**: model predicted Australia win (43%) but ended 1–1.",
+        "🧱 Australia underperformed xG (1 goals vs 4.4 xG).",
+        "🧱 Egypt underperformed xG (1 goals vs 5.4 xG).",
+        "💥 Australia created 4 big chances.",
+        "💥 Egypt created 7 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7103,29 +8558,36 @@
       "pA": 0.053,
       "lam": 2.22,
       "mu": 0.54,
-      "home_xg": 2.22,
-      "away_xg": 0.54,
+      "home_xg": 2.98,
+      "away_xg": 0.5,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 20,
+      "away_shots": 8,
+      "home_sot": 12,
+      "away_sot": 5,
+      "home_poss": 58.4,
+      "away_poss": 41.6,
+      "home_big_chances": 5,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "13",
+          "player": "Jhon Arias",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (74%). Final: 1–0.",
-        "🧱 Colombia underperformed xG (1 goals vs 2.2 xG)."
+        "🧱 Colombia underperformed xG (1 goals vs 3.0 xG).",
+        "💥 Colombia created 5 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7140,30 +8602,49 @@
       "pA": 0.44,
       "lam": 0.89,
       "mu": 1.36,
-      "home_xg": 0.89,
-      "away_xg": 1.36,
+      "home_xg": 1.06,
+      "away_xg": 1.02,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 10,
+      "away_shots": 5,
+      "home_sot": 6,
+      "away_sot": 5,
+      "home_poss": 43.8,
+      "away_poss": 56.2,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "49",
+          "player": "Azzedine Ounahi",
+          "type": "regular"
+        },
+        {
+          "min": "81",
+          "player": "Azzedine Ounahi",
+          "type": "regular"
+        },
+        {
+          "min": "97",
+          "player": "Soufiane Rahimi",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (44%). Final: 0–3.",
-        "🧱 Canada underperformed xG (0 goals vs 0.9 xG).",
-        "⚡ Morocco outscored xG (3 goals vs 1.4 xG) — clinical finishing."
+        "🧱 Canada underperformed xG (0 goals vs 1.1 xG).",
+        "⚡ Morocco outscored xG (3 goals vs 1.0 xG) — clinical finishing.",
+        "💥 Canada created 1 big chance.",
+        "💥 Morocco created 2 big chances.",
+        "🎯 Morocco: 3 goals from 5 shots (60% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7347,29 +8828,38 @@
       "pA": 0.441,
       "lam": 0.89,
       "mu": 1.36,
-      "home_xg": 0.89,
-      "away_xg": 1.36,
+      "home_xg": 1.04,
+      "away_xg": 1.93,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
+      "home_shots": 10,
+      "away_shots": 15,
+      "home_sot": 5,
+      "away_sot": 9,
+      "home_poss": 46.1,
+      "away_poss": 53.9,
+      "home_big_chances": 1,
+      "away_big_chances": 3,
       "home_goals": [],
-      "away_goals": [],
+      "away_goals": [
+        {
+          "min": "90",
+          "player": "Mikel Merino",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (44%). Final: 0–1.",
-        "🧱 Portugal underperformed xG (0 goals vs 0.9 xG)."
+        "🧱 Portugal underperformed xG (0 goals vs 1.0 xG).",
+        "🧱 Spain underperformed xG (1 goals vs 1.9 xG).",
+        "💥 Portugal created 1 big chance.",
+        "💥 Spain created 3 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7449,29 +8939,59 @@
       "pA": 0.026,
       "lam": 2.68,
       "mu": 0.45,
-      "home_xg": 2.68,
-      "away_xg": 0.45,
+      "home_xg": 3.72,
+      "away_xg": 1.0,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 19,
+      "away_shots": 5,
+      "home_sot": 12,
+      "away_sot": 2,
+      "home_poss": 58.8,
+      "away_poss": 41.2,
+      "home_big_chances": 6,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "78",
+          "player": "Cristian Romero",
+          "type": "regular"
+        },
+        {
+          "min": "82",
+          "player": "Lionel Messi",
+          "type": "regular"
+        },
+        {
+          "min": "91",
+          "player": "Enzo Fernández",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "14",
+          "player": "Yasser Ibrahim",
+          "type": "regular"
+        },
+        {
+          "min": "66",
+          "player": "Mostafa Zico",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (83%). Final: 3–2.",
-        "⚡ Egypt outscored xG (2 goals vs 0.5 xG) — clinical finishing."
+        "⚡ Egypt outscored xG (2 goals vs 1.0 xG) — clinical finishing.",
+        "💥 Argentina created 6 big chances.",
+        "💥 Egypt created 2 big chances.",
+        "🎯 Egypt: 2 goals from 5 shots (40% conversion)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7486,21 +9006,58 @@
       "pA": 0.425,
       "lam": 0.91,
       "mu": 1.33,
-      "home_xg": 0.91,
-      "away_xg": 1.33,
+      "home_xg": 4.46,
+      "away_xg": 5.73,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 12,
+      "away_shots": 20,
+      "home_sot": 7,
+      "away_sot": 13,
+      "home_poss": 52.5,
+      "away_poss": 47.5,
+      "home_big_chances": 5,
+      "away_big_chances": 7,
+      "home_goals": [
+        {
+          "min": "122",
+          "player": "Granit Xhaka",
+          "type": "penalty"
+        },
+        {
+          "min": "124",
+          "player": "Zeki Amdouni",
+          "type": "penalty"
+        },
+        {
+          "min": "128",
+          "player": "Cedric Itten",
+          "type": "penalty"
+        },
+        {
+          "min": "130",
+          "player": "Rubén Vargas",
+          "type": "penalty"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "121",
+          "player": "Juan Fernando Quintero",
+          "type": "penalty"
+        },
+        {
+          "min": "125",
+          "player": "Jaminton Campaz",
+          "type": "penalty"
+        },
+        {
+          "min": "129",
+          "player": "Luis Díaz",
+          "type": "penalty"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": true,
       "pens": {
         "home": 4,
@@ -7509,10 +9066,12 @@
       "winner": "HOME_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted Colombia win (42%) but ended 0–0.",
-        "🧱 Switzerland underperformed xG (0 goals vs 0.9 xG).",
-        "🧱 Colombia underperformed xG (0 goals vs 1.3 xG)."
+        "🧱 Switzerland underperformed xG (0 goals vs 4.5 xG).",
+        "🧱 Colombia underperformed xG (0 goals vs 5.7 xG).",
+        "💥 Switzerland created 5 big chances.",
+        "💥 Colombia created 7 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7632,28 +9191,47 @@
       "pA": 0.521,
       "lam": 0.78,
       "mu": 1.55,
-      "home_xg": 0.78,
-      "away_xg": 1.55,
+      "home_xg": 1.36,
+      "away_xg": 1.56,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 13,
+      "away_shots": 14,
+      "home_sot": 8,
+      "away_sot": 11,
+      "home_poss": 46.5,
+      "away_poss": 53.5,
+      "home_big_chances": 1,
+      "away_big_chances": 2,
+      "home_goals": [
+        {
+          "min": "35",
+          "player": "Andreas Schjelderup",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "46",
+          "player": "Jude Bellingham",
+          "type": "regular"
+        },
+        {
+          "min": "92",
+          "player": "Jude Bellingham",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
-        "✅ **Result matched prediction** (52%). Final: 1–2."
+        "✅ **Result matched prediction** (52%). Final: 1–2.",
+        "💥 Norway created 1 big chance.",
+        "💥 England created 2 big chances."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7668,29 +9246,52 @@
       "pA": 0.099,
       "lam": 1.83,
       "mu": 0.66,
-      "home_xg": 1.83,
-      "away_xg": 0.66,
+      "home_xg": 2.48,
+      "away_xg": 1.03,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 22,
+      "away_shots": 11,
+      "home_sot": 15,
+      "away_sot": 8,
+      "home_poss": 57.8,
+      "away_poss": 42.2,
+      "home_big_chances": 3,
+      "away_big_chances": 1,
+      "home_goals": [
+        {
+          "min": "9",
+          "player": "Alexis Mac Allister",
+          "type": "regular"
+        },
+        {
+          "min": "111",
+          "player": "Julián Alvarez",
+          "type": "regular"
+        },
+        {
+          "min": "120",
+          "player": "Lautaro Martínez",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "66",
+          "player": "Dan Ndoye",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (62%). Final: 3–1.",
-        "⚡ Argentina outscored xG (3 goals vs 1.8 xG) — clinical finishing."
+        "💥 Argentina created 3 big chances.",
+        "💥 Switzerland created 1 big chance."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7753,29 +9354,48 @@
       "pA": 0.293,
       "lam": 1.14,
       "mu": 1.06,
-      "home_xg": 1.14,
-      "away_xg": 1.06,
+      "home_xg": 0.65,
+      "away_xg": 1.95,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
-      "away_goals": [],
+      "home_shots": 5,
+      "away_shots": 15,
+      "home_sot": 4,
+      "away_sot": 9,
+      "home_poss": 39.3,
+      "away_poss": 60.7,
+      "home_big_chances": 1,
+      "away_big_chances": 3,
+      "home_goals": [
+        {
+          "min": "54",
+          "player": "Anthony Gordon",
+          "type": "regular"
+        }
+      ],
+      "away_goals": [
+        {
+          "min": "84",
+          "player": "Enzo Fernández",
+          "type": "regular"
+        },
+        {
+          "min": "91",
+          "player": "Lautaro Martínez",
+          "type": "regular"
+        }
+      ],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "AWAY_TEAM",
       "narrative": [
         "🚨 **Upset**: model predicted draw (37%) but ended 1–2.",
-        "⚡ Argentina outscored xG (2 goals vs 1.1 xG) — clinical finishing."
+        "💥 England created 1 big chance.",
+        "💥 Argentina created 3 big chances.",
+        "🎯 Argentina dominated possession (61%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     },
@@ -7882,35 +9502,43 @@
       "pA": 0.257,
       "lam": 1.22,
       "mu": 0.99,
-      "home_xg": 1.22,
-      "away_xg": 0.99,
+      "home_xg": 2.81,
+      "away_xg": 0.17,
       "real_xg": false,
-      "home_shots": null,
-      "away_shots": null,
-      "home_sot": null,
-      "away_sot": null,
-      "home_poss": null,
-      "away_poss": null,
-      "home_big_chances": null,
-      "away_big_chances": null,
-      "home_goals": [],
+      "home_shots": 20,
+      "away_shots": 2,
+      "home_sot": 15,
+      "away_sot": 1,
+      "home_poss": 62.1,
+      "away_poss": 37.9,
+      "home_big_chances": 4,
+      "away_big_chances": 0,
+      "home_goals": [
+        {
+          "min": "105",
+          "player": "Ferran Torres",
+          "type": "regular"
+        }
+      ],
       "away_goals": [],
       "reds": [],
-      "has_stats": false,
+      "has_stats": true,
       "went_pens": false,
       "pens": null,
       "winner": "HOME_TEAM",
       "narrative": [
         "✅ **Result matched prediction** (38%). Final: 1–0.",
-        "🧱 Argentina underperformed xG (0 goals vs 1.0 xG)."
+        "🧱 Spain underperformed xG (1 goals vs 2.8 xG).",
+        "💥 Spain created 4 big chances.",
+        "🎯 Spain dominated possession (62%)."
       ],
-      "nlbair": false,
+      "nlbair": true,
       "stadium": "",
       "city": ""
     }
   ],
   "real_xg_games": 0,
-  "nlbair_games": 49,
+  "nlbair_games": 94,
   "narratives_built": 104,
   "source": "football-data.org + mominullptr + nlbair/wc2026-events"
 }
